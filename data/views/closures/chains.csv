@@ -232,3 +232,4 @@ key,type,end,end_tick,span,spine_built,end_spine,units,records,closing,closure,s
 성장 person:파피용 신념,성장,ch50,161,33,1,1,event_goddessfall1 ch48 ch50,D926 D937 D1335 D2291,D2291,O108,확정
 성장 person:헬름 신념,성장,ch50,161,143,,1,char:352 event_seayouagain1 char:353 ch50,D1956 D1456 D2057 D2288,D2288,O121,확정
 관계 person:장화 ↔ person:홍련,관계,char:472,162,103,1,,event_newyearnewsword event_goddessfall1 ch48 char:472,D361 D359 D360 D362 D907 D1332 D1331 D2354,D2354,O103,확정
+관계 person:스카이 ↔ person:지휘관,관계,char:530,163,48,,,event_overthehorizon char:530,D750 D751 D2362,D2362,O236,확정

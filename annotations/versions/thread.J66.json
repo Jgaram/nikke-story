@@ -1,0 +1,26 @@
+{
+  "subject": "thread:J66",
+  "versions": [
+    {
+      "at": "fl:sky_on_the_rock",
+      "title": "세피의 열기구 — 비행 금지 명령",
+      "text": "아빠와 약속한 열기구 비행을 이룬 소녀 세피는 수술로 살 길을 얻었다 — 방주에 비행 금지 명령이 왜 기한 없이 내려졌는지는 남은 물음이다.",
+      "src": "f3bdeba788",
+      "session": "N3",
+      "by": "claude",
+      "date": "2026-11-27",
+      "status": "확정",
+      "reviews": [
+        {
+          "decision": "확정",
+          "by": "claude",
+          "date": "2026-11-27",
+          "session": "N3",
+          "hash": "dac89eaa9a",
+          "note": "N3 — 새 떡밥(독립) 1판, 처음 = 마지막 자리. 비행 금지의 까닭(Q402)은 열린 물음으로"
+        }
+      ],
+      "refs": ["F3229", "F3233", "F3236", "Q402"]
+    }
+  ]
+}

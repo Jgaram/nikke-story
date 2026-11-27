@@ -437,8 +437,8 @@ rid,name,target,source,word,lines,first
 131,페퍼,person:페퍼,episode,지휘관,30,ep:d_nikke_pepper_01#53
 131,페퍼,person:페퍼,episode,선배,9,ep:d_nikke_pepper_03#81
 131,페퍼,person:페퍼,episode,아저씨,3,ep:d_nikke_pepper_02#34
-131,페퍼,person:페퍼,story,선배,47,event_bluewaterisland1_01_s#69
-131,페퍼,person:페퍼,story,지휘관,11,event_bluewaterisland1_01_s#67
+131,페퍼,person:페퍼,story,선배,48,event_bluewaterisland1_01_s#69
+131,페퍼,person:페퍼,story,지휘관,14,event_bluewaterisland1_01_s#67
 131,페퍼,person:페퍼,story,부사령관님,1,d_main_13af_01#15
 131,페퍼,person:페퍼,story,여신님,1,event_bluewaterisland1_01_e#81
 132,메어리 : 베이 갓데스,person:메어리,voice,지휘관,10,c132_Lobby_Touch_Love_3
@@ -1111,6 +1111,15 @@ rid,name,target,source,word,lines,first
 521,크러스트,person:크러스트,story,선생님,2,event_trueflavor_01_s#6
 521,크러스트,person:크러스트,story,당신,1,event_trueflavor_04_s#86
 521,크러스트,person:크러스트,story,사장님,1,event_newflavor_01_s#48
+530,스카이,person:스카이,episode,주인님,11,ep:d_nikke_sky_03#15
+530,스카이,person:스카이,episode,손님,1,ep:d_nikke_sky_04#7
+530,스카이,person:스카이,story,사장님,6,fl:sky_on_the_rock_10#21
+530,스카이,person:스카이,story,부모님,2,fl:sky_on_the_rock_01#42
+530,스카이,person:스카이,story,선생님,2,fl:sky_on_the_rock_12#104
+530,스카이,person:스카이,story,손님,1,fl:sky_on_the_rock_02#84
+530,스카이,person:스카이,story,아버님,1,fl:sky_on_the_rock_03#104
+530,스카이,person:스카이,story,아저씨,1,fl:sky_on_the_rock_03#28
+530,스카이,person:스카이,story,어머님,1,fl:sky_on_the_rock_03#103
 532,소라,person:소라,episode,오빠,7,ep:d_nikke_sora_01#46
 532,소라,person:소라,episode,우승자님,1,ep:d_nikke_sora_02#23
 532,소라,person:소라,story,사장님,8,event_overthehorizon_06_e#70

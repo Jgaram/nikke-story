@@ -488,6 +488,8 @@
 - ↺ S240 event_overthehorizon [구간] — 범위 (~ ch25–ch26) · 카운터스의 지상 일부 탈환(주둔지 01) 전 — 비행 교육과 그 뒤 3일, 소라를 쫓아 아…
 - char:532 — 호감도 · 범위 (~ ch25–ch26) · 공개 115(2025-07-03) ◀13
 - ↺ S242 char:532 [회상] — 범위 (~ ch25–ch26) · 소라와의 첫 만남(01–04) — event_overthehorizon 비행 교육 전, 지…
+- char:530 — 호감도 · 범위 (~ ch25–ch26) · 공개 163(2026-11-19) ◀25
+- ↺ S418 char:530 [회상] — 범위 (~ ch25–ch26) · 스카이와의 첫 만남 — OVER THE HORIZON의 비행 교육(멀미로 의무실에 간 날)
 - char:330 — 호감도 · 판별 · 공개 73(2024-04-25) ◀4
 - ↺ S145 char:330 [회상] — 판별 · 지휘관이 증표를 보며 떠올린, 크라운 · 차임 · 레드 후드가 카운터스 곁에 있던 때(CH…
 - ↺ S264 side:eden_spear [구간] — 범위 (ch25–ch26 ~ ch39) · CH.25 뒤 — 도로시가 두고 간 니힐리스타를 인헤르트가 거둠
@@ -750,12 +752,12 @@
 - ↺ S408 fl:maria-n [구간] — 범위 (ch50 뒤 ~) · CH.50 뒤 — 검은 달 안의 마리안
 - char:19 — 호감도 · 범위 (ch50 뒤 ~) · 공개 161(2026-10-29)
 
-## 작중 축에 닿지 않음 — 상대(다른 단위와의 앞뒤만) 67
+## 작중 축에 닿지 않음 — 상대(다른 단위와의 앞뒤만) 68
 
 - 서브퀘스트 34: sub:콜렉터_00 · sub:세르반_00 · sub:트레저_헌터_00 · sub:트레저_헌터_01 · sub:중앙_정부_공식__00 · sub:세르반_01 · sub:중앙_정부_공식__01 · sub:세르반_02 · sub:콜렉터_01 · sub:미실리스_연구팀_00 · sub:트레저_헌터_02 · sub:롬_00 · sub:시리얼_00 · sub:음악_애호가_00 · sub:산해진미_00 · sub:러블리_드림_00 · sub:세르반_03 · sub:미실리스_연구팀_01 · sub:롬_01 · sub:방주_난민_00 · sub:방주_난민_01 · sub:방주_난민_02 · sub:방주_난민_03 · sub:트레저_헌터_03 · sub:중앙_정부_공식__02 · sub:시리얼_01 · sub:러블리_드림_01 · sub:미실리스_연구팀_02 · sub:롬_02 · sub:로망티스트_00 · sub:미실리스_연구팀_03 · sub:산해진미_01 · sub:로망티스트_01 · sub:음악_애호가_01
 - 호감도 15: char:430 · char:431 · char:432 · char:352 · char:401 · char:402 · char:392 · char:351 · char:550 · char:833 · char:830 · char:831 · char:832 · char:580 · char:582
 - 조각(회상) 15: S44 char:30 · S58 event_cherryblossom · S80 char:380 · S95 char:450 · S114 event_neverland1 · S144 event_lastkingdom1 · S150 event_goldencoinrush1 · S155 event_claymore · S175 side:wordless · S192 event_icedragonsaga1 · S216 side:mudfish · S232 event_lordforjustice · S258 fl:reborn_evil · S290 fl:sin_editor · S300 fl:lie_cause_recoil
-- 이벤트 3: event_ltk · event_schooloflock · fl:sin_editor
+- 이벤트 4: event_ltk · event_schooloflock · fl:sin_editor · fl:sky_on_the_rock
 
 ## 시점 불명 58
 

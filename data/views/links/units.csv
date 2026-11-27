@@ -207,7 +207,7 @@ order,unit,kind,in_units,out_units,strong_units,sequel,records_units,shared_unit
 206,char:271,호감도,1,2,3,0,1,2,,,,0,0,,person:누아르,누아르
 207,event_queensorder,이벤트,5,5,6,0,3,8,,,,0,0,,org:헤도니아 org:언더월드_퀸 person:로산나 person:목단 person:사쿠라 person:머스탱,Queen's Order
 208,char:280,호감도,1,2,3,0,1,3,,,,0,0,,org:헤도니아 org:언더월드_퀸 person:로산나,로산나
-209,event_bluewaterisland,이벤트,11,10,16,1,7,18,,,,0,0,,org:세라핌 place:블루워터_아일랜드 person:페퍼 concept:크라켄 place:리페어_센터 person:얀,BLUEWATER ISLAND
+209,event_bluewaterisland,이벤트,11,11,17,1,7,19,,,,0,0,,org:세라핌 place:블루워터_아일랜드 concept:크라켄 person:페퍼 place:리페어_센터 person:얀,BLUEWATER ISLAND
 210,char:132,호감도,1,2,2,0,0,3,,,고립,0,0,,person:메어리 person:네온,메어리 : 베이 갓데스
 211,char:14,호감도,2,2,2,0,1,4,,,,0,0,,org:마이티_툴즈 person:리타 person:네온,네온 : 블루 오션
 212,event_nyanyaparadise,이벤트,1,2,1,0,1,3,,,,0,0,,person:루루 person:네로 place:방주,NYA NYA PARADISE
@@ -261,7 +261,7 @@ order,unit,kind,in_units,out_units,strong_units,sequel,records_units,shared_unit
 260,char:62,호감도,1,2,3,0,0,3,,,고립,0,0,,place:설온장 person:미카 person:벨로타,미카 : 스노우 버디
 261,event_newyearnewsword,이벤트,10,16,21,0,13,16,,,,0,6,ch46 ch47 ch48 ch50,item:화무십일홍 org:근접_전투_스쿼드 person:노이즈 person:장화 concept:페어리_테일 org:인류연합군,"NEW YEAR, NEW SWORD"
 262,char:225,호감도,5,5,10,0,2,9,,,,0,0,,org:근접_전투_스쿼드 person:릴리바이스 person:홍련 person:레드_후드 person:도로시 org:갓데스,홍련 : 흑영
-263,event_lionheart,이벤트,3,4,6,0,0,7,,,고립,0,0,,org:동물권_단체 person:티미 org:해피_주 person:레오나 person:비스킷 person:길로틴,LION HEART
+263,event_lionheart,이벤트,3,4,6,0,0,7,,,고립,0,0,,org:동물권_단체 person:티미 org:해피_주 person:레오나 person:길로틴 person:비스킷,LION HEART
 264,char:382,호감도,1,3,3,0,0,4,,,고립,0,0,,person:티미 org:해피_주 person:레오나 place:지상,레오나
 265,event_dirtybackyard,이벤트,6,12,18,1,9,12,,,,0,15,ch30 ch40 ch41 ch44 ch45,place:포그_할로우 org:모란회 person:진 place:블랙넷 concept:미스트 org:언더월드_퀸,DIRTY BACKYARD
 266,char:281,호감도,2,4,6,0,0,6,,,고립,0,0,,concept:크레디트 org:모란회 person:진 person:목단,목단
@@ -389,7 +389,7 @@ order,unit,kind,in_units,out_units,strong_units,sequel,records_units,shared_unit
 388,char:852,호감도,2,2,3,0,2,3,,,,0,0,,person:릴리 person:아담 person:일레그 concept:랩쳐,릴리
 389,char:850,호감도,2,4,1,0,0,6,,,고립,0,0,,person:이브 person:라피 person:아니스 place:지상 concept:랩쳐,이브
 390,char:851,호감도,2,2,1,0,0,4,,,고립,0,0,,person:레이븐 person:콤 place:지상 place:방주 concept:니케,레이븐
-391,event_overthehorizon,이벤트,9,8,13,0,9,11,,,,3,1,ch00 ch22 ch26 ch47,org:오버_더_호라이즌 person:스카이 place:코스모_버거 person:시엘로 person:소라 org:자원_채집_부대,OVER THE HORIZON
+391,event_overthehorizon,이벤트,9,9,14,0,9,12,,,,3,1,ch00 ch22 ch26 ch47,place:코스모_버거 org:오버_더_호라이즌 person:시엘로 person:스카이 org:자원_채집_부대 person:소라,OVER THE HORIZON
 392,char:532,호감도,1,1,2,0,2,2,,,,0,0,,person:소라,소라
 393,fl:boom_the_ghost,이벤트,17,9,22,0,9,20,,,,6,8,ch23 ch24 ch25 ch26 ch37 ch45 ch46,person:꼼꼼이 person:뚝딱이 person:마오 person:싹싹이 person:알프레드 person:지글이,BOOM! THE GHOST!
 394,char:234,호감도,1,2,3,0,1,2,,,,0,1,ch46,person:도로시,도로시 : 세렌디피티
@@ -460,13 +460,13 @@ order,unit,kind,in_units,out_units,strong_units,sequel,records_units,shared_unit
 459,char:600,호감도,1,1,2,0,0,2,,,고립,0,0,,person:민트,민트
 460,fl:bitter_spice,이벤트,5,2,7,1,5,4,,,,2,0,ch36 ch38,org:Twinkle_Twin_Star person:민트 person:프리카 person:머스탱 person:아니스,BITTER SPICE
 461,char:601,호감도,1,0,1,0,1,1,,,,0,0,,person:프리카,프리카
-462,fl:ark_ranger,이벤트,22,8,27,0,11,24,,,,7,4,ch23 ch27 ch42 ch45 ch47 ch48 ch49,org:A.F.F. person:루크 person:아크레인저_레드 person:아크레인저_블루 person:호프 org:블레이즈_아웃,ARK RANGER
+462,fl:ark_ranger,이벤트,22,9,28,0,11,25,,,,7,4,ch23 ch27 ch42 ch45 ch47 ch48 ch49,org:A.F.F. person:루크 person:아크레인저_레드 person:아크레인저_블루 person:호프 org:블레이즈_아웃,ARK RANGER
 463,char:570,호감도,2,2,3,0,0,4,,,고립,0,0,,person:레오나 person:아크레인저_블랙 org:아크레인저 place:방주,아크레인저 블랙
 464,fl:wave_to_you,이벤트,18,8,22,2,9,18,,,,0,0,,concept:아일랜드_이터 person:펭군_2호 person:티아 person:나가 person:라이 person:모리,WAVE TO YOU
 465,char:515,호감도,1,1,2,0,0,2,,,고립,0,0,,person:신데렐라,신데렐라 : 크리스탈 웨이브
 466,char:322,호감도,1,0,1,0,0,1,,,고립,0,0,,person:티아 person:나가 person:마르차나,마르차나 : 마린 스터디
 467,fl:project_matis,이벤트,24,6,28,0,12,19,,,,14,0,ch11 ch12 ch14 ch15 ch17 ch18 ch35,concept:하베스터 person:라라 person:엔메 item:이터널_라이프 person:샛별 incident:2차_지상_탈환전,PROJECT MATIS
-468,char:103,호감도,3,1,4,0,0,4,,,고립,0,0,,person:비스킷 person:코코아 person:라플라스,라플라스 : 얼티밋 히어로
+468,char:103,호감도,3,2,5,0,0,5,,,고립,0,0,,person:비스킷 person:코코아 person:라플라스,라플라스 : 얼티밋 히어로
 469,char:105,호감도,2,3,4,0,1,4,,,,0,0,,person:맥스웰 org:메티스 concept:니케,맥스웰 : 오디너리 미케닉
 470,ch47,메인,14,8,21,2,16,13,,,,,,,person:시엘로 person:애니힐리오 person:장화 incident:3차_지상_탈환전 person:온리_원 place:승리의_날개_호,CHAPTER.47 개전
 471,relic:승리를_부르는_그림자,유실물,2,2,3,0,2,3,,,,1,0,ch47,place:승리의_날개_호 org:갓데스 concept:랩쳐,승리를 부르는 그림자
@@ -478,7 +478,7 @@ order,unit,kind,in_units,out_units,strong_units,sequel,records_units,shared_unit
 477,char:871,호감도,2,1,3,0,1,3,,,,0,0,,person:곰 person:유키코 place:설온장 person:미카,유키코
 478,fl:great_villain_union,이벤트,9,3,11,0,4,9,,,,7,0,ch38 ch41 ch42,org:빌런_연합 person:글러트니 person:온리_원 person:지즈 person:드레이크 person:그레이브,GREAT VILLAIN UNION
 479,char:104,호감도,2,2,2,0,0,4,,,고립,0,0,,org:빌런_연합 person:드레이크 place:방주,드레이크 : 그레이트 빌런
-480,fl:coin_rush_show_down,이벤트,17,5,17,0,3,20,,,,1,0,ch45,concept:바니_슈트 concept:테크_웨어 incident:코인_러시_쇼다운 org:대테러부대 person:경비_팀장 concept:컨버터,COIN RUSH SHOWDOWN
+480,fl:coin_rush_show_down,이벤트,17,6,18,0,3,21,,,,1,0,ch45,concept:바니_슈트 concept:테크_웨어 incident:코인_러시_쇼다운 org:대테러부대 person:경비_팀장 concept:컨버터,COIN RUSH SHOWDOWN
 481,char:404,호감도,1,0,1,0,0,1,,,고립,0,0,,person:길티,길티 : 마이티 바니
 482,char:405,호감도,2,0,2,0,0,2,,,고립,0,0,,person:신 person:마스트,신 : 스위프트 바니
 483,fl:little_witch_trick,이벤트,10,1,11,0,4,7,,,,0,0,,incident:할로윈_축제 place:미스터리_박스 person:레이블 person:메이든 person:미카 person:벨로타,LITTLE WITCH TRICK
@@ -489,9 +489,11 @@ order,unit,kind,in_units,out_units,strong_units,sequel,records_units,shared_unit
 488,ch50,메인,39,7,45,1,25,31,,,,,,,concept:검은_달 org:에덴 org:올드_테일즈 concept:유사_세계 person:베르누이아 concept:머신_메사이어,CHAPTER.50 부상
 489,relic:신임_장교의_일지,유실물,3,1,4,0,2,2,,,,0,0,,org:갓데스 person:엔더슨,신임 장교의 일지
 490,relic:하지_말아야_할_일,유실물,1,1,2,0,2,0,,,,1,0,ch50,,하지 말아야 할 일
-491,fl:maria-n,이벤트,32,4,36,0,31,11,,,,43,0,ch00 ch01 ch04 ch05 ch07 ch09 ch13 ch14 ch15 ch24 ch39 ch45 ch48 ch50,person:1호 person:2호 person:3호 person:5호 person:에바 person:에블라,MARIA-n
+491,fl:maria-n,이벤트,32,5,36,0,31,12,,,,43,0,ch00 ch01 ch04 ch05 ch07 ch09 ch13 ch14 ch15 ch24 ch39 ch45 ch48 ch50,person:1호 person:2호 person:3호 person:5호 person:에바 person:에블라,MARIA-n
 492,erelic:maria-n_dialog,유실물,6,2,8,0,6,4,,,,4,0,ch01 ch02 ch50,org:실버건 person:닥터_마리아 person:마리아-n person:미러 person:리버렐리오 person:마리안,MARIA-n 필드 대화
 493,erelic:fading_affection,유실물,3,1,4,0,2,3,,,,2,0,ch01,person:닥터_마리아 person:마리아-n concept:블랙스미스 person:마리안 concept:침식 place:지상,FADING AFFECTION
 494,char:473,호감도,8,1,9,0,4,5,,,,3,0,ch47 ch48,org:인헤르트 person:레드_슈즈 person:세실 person:라푼젤 concept:NIMPH place:에덴,라푼젤 : 생츄어리
 495,char:19,호감도,3,0,3,0,2,1,,,,1,0,ch50,person:마리안,마리안 : 퀸
 496,char:472,호감도,6,0,6,0,2,5,,,,4,0,ch47 ch48,item:화무십일홍 person:장화 place:궤도_엘리베이터 person:세실 person:홍련 place:에덴,홍련 : 신살
+497,fl:sky_on_the_rock,이벤트,4,1,4,0,0,5,,,고립,0,0,,person:세피 place:락_스피릿호 org:오버_더_호라이즌 person:스카이 person:페퍼 person:잉그리드,SKY ON THE ROCK
+498,char:530,호감도,3,0,3,0,0,3,,,고립,0,0,,person:스카이 person:소라 person:비스킷,스카이

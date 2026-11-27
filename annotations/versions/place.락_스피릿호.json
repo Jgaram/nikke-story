@@ -1,0 +1,18 @@
+{
+  "subject": "place:락_스피릿호",
+  "versions": [
+    {
+      "at": "fl:sky_on_the_rock",
+      "text": "세피가 아빠와 함께 만든 열기구. 스카이가 처음 띄우며 락 스피릿호라 이름 붙였다.",
+      "src": "ce29e37e72",
+      "session": "N3",
+      "by": "claude",
+      "date": "2026-11-27",
+      "status": "확정",
+      "reviews": [
+        { "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "N3", "hash": "c8b963d1e3", "note": "N3 — 새 사전(탈것) 1판, 분석용 설명을 이 단위에서 씀" }
+      ],
+      "refs": ["F3234", "E1771"]
+    }
+  ]
+}

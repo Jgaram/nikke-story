@@ -495,3 +495,5 @@ order,tick,unit,kind,class,place,lo,hi,via,records,pieces,flashbacks,relations,n
 494,161,char:473,호감도,판별,ch48,113,113,단위,S412,,,중 ch48,,,ch50,앞,2
 495,161,char:19,호감도,범위,ch50 뒤 ~,118,,단위,S414 S415,,S415,뒤 ch50,,,ch50,걸침,
 496,162,char:472,호감도,판별,ch48,113,113,단위,S413,,,중 ch48,,,ch50,앞,2
+497,163,fl:sky_on_the_rock,이벤트,상대,,,,단위,S417,,,뒤 S240,,,ch50,,
+498,163,char:530,호감도,범위,~ ch25–ch26,,,회상,S418,,S418,,,,ch50,앞,25

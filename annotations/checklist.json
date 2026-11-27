@@ -1020,6 +1020,94 @@
       "note": "호감도 일상극 — 기록에서 안 나오는 스토리 사이 관계 없음",
       "session": "U11",
       "date": "2026-11-27"
+    },
+    {
+      "patch": "2026-11-19",
+      "unit": null,
+      "item": "spine",
+      "note": "11월 19일 공지에 주년 · 하프 · 신년 말 없음(SKY ON THE ROCK은 신규 스토리 이벤트) — 척추 문 밖, spine.json에 더하지 않음",
+      "session": "N3",
+      "date": "2026-11-27"
+    },
+    {
+      "patch": "2026-11-19",
+      "unit": null,
+      "item": "leads",
+      "note": "새 줄기는 J66(독립)뿐 — 뼈대 줄기 · 주인이 새로 생기지 않아 주역 명단 그대로(leads.mjs 명단 20 · 명단에 없음 0)",
+      "session": "N3",
+      "date": "2026-11-27"
+    },
+    {
+      "patch": "2026-11-19",
+      "unit": null,
+      "item": "majors",
+      "note": "majors.mjs 다시 셈 — 주요 인물 8 · 띠 23 · 어긋남 0, 문턱 32는 여전히 가장 큰 틈(29.5–39.5) 안",
+      "session": "N3",
+      "date": "2026-11-27"
+    },
+    {
+      "patch": "2026-11-19",
+      "unit": null,
+      "item": "closures",
+      "note": "closures --add: 새 사슬 O236(스카이 ↔ 지휘관 — OVER THE HORIZON D750 · D751 → char:530 D2362) 확정, 호감도 마지막 편 고백(판례 O1 · O30 · O70). 끝 단위에 다른 O가 없어 합류 없음. SKY ON THE ROCK의 스카이 · 세피 변화는 한 단위 안이라 사슬 없음",
+      "session": "N3",
+      "date": "2026-11-27"
+    },
+    {
+      "patch": "2026-11-19",
+      "unit": null,
+      "item": "versions",
+      "note": "새 떡밥 J66 1판 · 새 사전 place:락_스피릿호 1판(분석용 설명이 비어 있어 채움) 확정, person:세피는 인물이라 판 없음. versions.mjs check --all 낡은 판 0",
+      "session": "N3",
+      "date": "2026-11-27"
+    },
+    {
+      "patch": "2026-11-19",
+      "unit": null,
+      "item": "april-fools",
+      "note": "만우절 단위 없음 — 11월 패치",
+      "session": "N3",
+      "date": "2026-11-27"
+    },
+    {
+      "patch": "2026-11-19",
+      "unit": "fl:sky_on_the_rock",
+      "item": "affiliations",
+      "note": "새 T 없음 — 스카이 · 시엘로 · 소라의 오버 더 호라이즌, 잉그리드 · 페퍼 · 메어리는 기존 소속 그대로, 세피는 조직에 들지 않는다. 새 실장판 스카이의 스쿼드 공개 자리는 앞 이벤트 근거로 T144(event_overthehorizon_01_s)",
+      "session": "N3",
+      "date": "2026-11-27"
+    },
+    {
+      "patch": "2026-11-19",
+      "unit": "fl:sky_on_the_rock",
+      "item": "addresses",
+      "note": "이 단위에 새 실장판 없음 — 새 실장판 스카이의 호칭은 호감도 판 char:530의 A188(캡틴)",
+      "session": "N3",
+      "date": "2026-11-27"
+    },
+    {
+      "patch": "2026-11-19",
+      "unit": "fl:sky_on_the_rock",
+      "item": "portraits",
+      "note": "새 이름표 세피는 nikke-db 이름에 없는 NPC — portraits.mjs 다시 돌려 새 아이콘 0(스카이 c530은 이미 있음). 메인 밖이라 모습 코드 해당 없음, marks.mjs 새 스쿼드 마크 0",
+      "session": "N3",
+      "date": "2026-11-27"
+    },
+    {
+      "patch": "2026-11-19",
+      "unit": "char:530",
+      "item": "affiliations",
+      "note": "소속 이동 없음 — 게임 소속(엘리시온 · 오버 더 호라이즌)이 마크를 맡는다. 스쿼드는 출시보다 앞선 OVER THE HORIZON에서 드러나 T144(소속 · 리더 · 기장), 엘리시온은 그 앞 원문에 이름이 없어 출시 자리",
+      "session": "N3",
+      "date": "2026-11-27"
+    },
+    {
+      "patch": "2026-11-19",
+      "unit": "char:530",
+      "item": "portraits",
+      "note": "호감도 판 그림 c530은 이미 있음(portraits.mjs 받음 0) — 새 이름표 없음, 모습 코드 해당 없음",
+      "session": "N3",
+      "date": "2026-11-27"
     }
   ]
 }

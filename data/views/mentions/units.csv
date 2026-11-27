@@ -495,3 +495,5 @@ order,unit,kind,scenes,persons,terms,new_persons,new_terms,unknown_lines
 494,char:473,호감도,5,10,10,0,0,0
 495,char:19,호감도,5,2,3,0,0,0
 496,char:472,호감도,5,9,11,0,0,0
+497,fl:sky_on_the_rock,이벤트,15,8,5,1,1,6
+498,char:530,호감도,5,6,2,0,0,0

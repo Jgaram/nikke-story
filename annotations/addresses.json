@@ -4196,6 +4196,21 @@
     "by": "claude",
     "session": "N3",
     "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-11-17", "session": "N3", "note": "U3 — 2026-10-29 새 실장판, W22 판정 기준" }]
+  },
+  {
+    "id": "A188",
+    "rid": 530,
+    "person": "person:스카이",
+    "address": "캡틴",
+    "also": ["주인님"],
+    "voice": ["c530_Field_Touch_1", "c530_Ult_Skill_Ready_1", "c530_Win_1"],
+    "evidence": [{ "scene": "ep:d_nikke_sky_05", "lines": [11, 12] }, { "scene": "ep:d_nikke_sky_03", "lines": [19] }],
+    "reason": "음성 대사와 호감도 스토리 모두 캡틴이다(OVER THE HORIZON에서 붙은 호칭). 호감도 03에서 잠깐 주인님이라 불렀다가 05에서 캡틴으로 돌아온다 — 지휘관에게 직접 쓴 말이라 also.",
+    "confidence": "확실",
+    "status": "확정",
+    "by": "claude",
+    "session": "N3",
+    "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "N3", "note": "U3 — 2026-11-19 새 실장판, W22 판정 기준" }]
   }
  ]
 }

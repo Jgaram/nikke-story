@@ -1,6 +1,6 @@
 target,type,kind,name,scenes,units,speaks,named,alias,first_order,first_unit,first_scene,first_seq,first_how,first_speaks_unit,first_named_unit,last_order,last_unit,last_scene,excluded_names,unit_names,precision
 concept:니케,concept,존재,니케,1323,329,0,3566,0,1,ch00,d_main_01_01_s,17,named,,ch00,496,char:472,ep:d_nikke_hongryeon_goddeath_02,,,
-concept:랩쳐,concept,존재,랩쳐,1114,273,0,3286,0,1,ch00,d_main_01_01_s,24,named,,ch00,495,char:19,ep:d_nikke_marian_queen_03,,,
+concept:랩쳐,concept,존재,랩쳐,1115,274,0,3289,0,1,ch00,d_main_01_01_s,24,named,,ch00,497,fl:sky_on_the_rock,fl:sky_on_the_rock_10,,,
 org:니케_관리부,org,부서,니케 관리부,3,3,0,3,0,1,ch00,d_main_01_01_s,17,named,,ch00,491,fl:maria-n,fl:maria-n_26,,,
 org:스쿼드_04-F,org,스쿼드,스쿼드 04-F,3,3,0,4,0,1,ch00,d_main_01_03_s,30,named,,ch00,491,fl:maria-n,fl:maria-n_26,,,
 org:실버건,org,스쿼드,실버건,9,3,0,13,0,1,ch00,d_main_01_03_s,39,named,,ch00,491,fl:maria-n,fl:maria-n_26,,,
@@ -8,8 +8,8 @@ org:중앙_정부,org,정부,중앙 정부,345,143,0,621,593,1,ch00,d_main_01_01
 person:라피,person,니케,라피,983,236,9490,1607,0,1,ch00,d_main_01_03_s,8,speaks,ch00,ch00,491,fl:maria-n,fl:maria-n_26,,,라피 5/5
 person:마리안,person,니케,마리안,361,43,2408,1512,0,1,ch00,d_main_01_01_s,0,speaks,ch00,ch00,495,char:19,ep:d_nikke_marian_queen_05,,,마리안 3/3
 person:아니스,person,니케,아니스,910,233,11594,1688,0,1,ch00,d_main_01_03_s,7,speaks,ch00,ch00,491,fl:maria-n,fl:maria-n_26,,,아니스 3/3
-person:지휘관,person,인물,지휘관,3005,419,36256,5586,0,1,ch00,d_main_01_01_s,4,named,ch00,ch00,496,char:472,ep:d_nikke_hongryeon_goddeath_01,,,지휘관 10/10
-place:방주,place,도시,방주,1334,340,0,4271,0,1,ch00,d_main_01_01_s,4,named,,ch00,496,char:472,ep:d_nikke_hongryeon_goddeath_02,,,
+person:지휘관,person,인물,지휘관,3021,421,36482,5591,0,1,ch00,d_main_01_01_s,4,named,ch00,ch00,498,char:530,ep:d_nikke_sky_05,,,지휘관 10/10
+place:방주,place,도시,방주,1338,341,0,4278,0,1,ch00,d_main_01_01_s,4,named,,ch00,497,fl:sky_on_the_rock,fl:sky_on_the_rock_13,,,
 place:사관학교,place,학교,사관학교,34,22,0,42,0,1,ch00,d_main_01_03_e,26,named,,ch00,491,fl:maria-n,fl:maria-n_26,,,
 place:지상,place,지역,지상,951,294,0,2120,0,1,ch00,d_main_01_03_e,2,named,,ch00,496,char:472,ep:d_nikke_hongryeon_goddeath_01,,,지상 10/10
 concept:로드_급,concept,랩쳐 등급,로드 급,41,27,0,66,0,2,ch01,d_main_01_06_s,0,named,,ch01,491,fl:maria-n,fl:maria-n_22,,,
@@ -20,11 +20,11 @@ concept:콜링_시그널,concept,현상,콜링 시그널,26,16,0,42,0,2,ch01,d_m
 concept:타일런트_급,concept,랩쳐 등급,타일런트 급,61,39,0,80,91,2,ch01,d_main_01_07_s,44,alias,,ch01,491,fl:maria-n,fl:maria-n_26,,,
 org:엘리시온,org,기업,엘리시온,125,69,0,228,0,2,ch01,d_main_01af_03,5,named,,ch01,491,fl:maria-n,fl:maria-n_25,,,
 org:정보부,org,부서,정보부,14,10,0,15,0,2,ch01,d_main_01_05,19,named,,ch01,377,event_unbreakablesphere1,event_unbreakablesphere2_02_s,,,정보부 8/10
-org:카운터스,org,스쿼드,카운터스,161,85,0,226,0,2,ch01,d_main_01af_03,22,named,,ch01,496,char:472,ep:d_nikke_hongryeon_goddeath_05,,,
+org:카운터스,org,스쿼드,카운터스,162,86,0,227,0,2,ch01,d_main_01af_03,22,named,,ch01,497,fl:sky_on_the_rock,fl:sky_on_the_rock_13,,,
 person:네온,person,니케,네온,828,223,6691,867,0,2,ch01,d_main_01af_05,3,speaks,ch01,ch01,488,ch50,d_main_50_af_09,,,네온 10/10
 person:시프티,person,인물,시프티,178,43,1345,140,0,2,ch01,d_main_01_05,0,speaks,ch01,ch01,491,fl:maria-n,fl:maria-n_26,,,시프티 3/3
 person:엔더슨,person,인물,엔더슨,130,51,1852,168,0,2,ch01,d_main_01af_01,24,speaks,ch01,ch01,491,fl:maria-n,fl:maria-n_17,,,엔더슨 3/3
-person:잉그리드,person,인물,잉그리드,172,74,2142,226,0,2,ch01,d_main_01af_03,0,speaks,ch01,ch01,488,ch50,d_main_50_af_10,,,잉그리드 3/3
+person:잉그리드,person,인물,잉그리드,175,75,2206,237,0,2,ch01,d_main_01af_03,0,speaks,ch01,ch01,497,fl:sky_on_the_rock,fl:sky_on_the_rock_13,,,잉그리드 3/3
 place:시뮬레이션_룸,place,시설,시뮬레이션 룸,31,23,0,41,0,2,ch01,d_main_01af_02,12,named,,ch01,494,char:473,ep:d_nikke_rapunzel_sanctuary_02,,,
 concept:그레이브_디거,concept,랩쳐 종류,그레이브 디거,4,4,0,4,0,4,ch02,d_main_02_08_s,29,named,,ch02,416,ch42,d_main_42_02,,,
 concept:에블라_입자,concept,물질,에블라 입자,54,34,0,91,0,4,ch02,d_main_02_01,11,named,,ch02,488,ch50,d_main_50_11_e,,,
@@ -45,7 +45,7 @@ person:콜렉터,person,인물,콜렉터,3,3,217,13,0,7,sub:콜렉터_00,sub:콜
 place:블랙넷,place,시장,블랙넷,21,11,0,52,0,7,sub:콜렉터_00,sub:콜렉터_00,26,named,,sub:콜렉터_00,450,ch45,d_main_45_10,,,
 place:아우터_림,place,지역,아우터 림,218,70,0,703,0,7,sub:콜렉터_00,sub:콜렉터_00,5,named,,sub:콜렉터_00,488,ch50,d_main_50_af_03,,,
 person:토커티브,person,랩쳐,토커티브,86,24,423,203,0,10,ch03,d_main_03_03,8,named,ch04,ch03,491,fl:maria-n,fl:maria-n_26,,,토커티브 3/3
-concept:로열,concept,계층,로열,41,28,0,104,0,11,sub:세르반_00,sub:세르반_00,3,named,,sub:세르반_00,455,char:17,ep:d_nikke_anis_star_02,,,로열 9/10
+concept:로열,concept,계층,로열,42,29,0,105,0,11,sub:세르반_00,sub:세르반_00,3,named,,sub:세르반_00,498,char:530,ep:d_nikke_sky_02,,,로열 9/10
 person:세르반,person,인물,세르반,4,4,255,12,0,11,sub:세르반_00,sub:세르반_00,0,named,sub:세르반_00,sub:세르반_00,65,sub:세르반_03,sub:세르반_03,,,세르반 3/3
 org:자원_채집_부대,org,부대,자원 채집 부대,10,8,0,12,7,12,sub:트레저_헌터_00,sub:트레저_헌터_00,43,alias,,sub:트레저_헌터_00,391,event_overthehorizon,event_overthehorizon_06_e,,,
 person:트레저_헌터,person,인물,트레저 헌터,4,4,211,14,0,12,sub:트레저_헌터_00,sub:트레저_헌터_00,0,named,sub:트레저_헌터_00,sub:트레저_헌터_00,83,sub:트레저_헌터_03,sub:트레저_헌터_03,,,트레저 헌터 3/3
@@ -144,11 +144,11 @@ concept:갓데시움,concept,물질,갓데시움,11,10,0,16,0,64,ch13,d_main_13_
 item:아틀라스_케이지,item,설비,아틀라스 케이지,11,5,0,21,0,64,ch13,d_main_13af_03,4,named,,ch13,418,event_goddessfall1,event_goddessfall1_02_s,,,
 org:인피니티_레일,org,스쿼드,인피니티 레일,10,10,0,18,0,64,ch13,d_main_13_04,12,named,,ch13,488,ch50,d_main_50_03,,,
 person:디젤,person,니케,디젤,72,18,1171,170,0,64,ch13,d_main_13_04,13,speaks,ch13,ch13,488,ch50,d_main_50_af_04,,,디젤 5/5
-person:메어리,person,니케,메어리,132,31,2154,253,0,64,ch13,d_main_13af_01,0,speaks,ch13,ch13,486,ch49,d_main_49_03,,,메어리 3/3
+person:메어리,person,니케,메어리,134,32,2166,258,0,64,ch13,d_main_13af_01,0,speaks,ch13,ch13,497,fl:sky_on_the_rock,fl:sky_on_the_rock_13,,,메어리 3/3
 person:브리드,person,니케,브리드,63,16,846,201,0,64,ch13,d_main_13_04,16,speaks,ch13,ch13,488,ch50,d_main_50_af_04,,,브리드 10/10
 person:솔린,person,니케,솔린,75,14,1931,199,0,64,ch13,d_main_13_04,15,speaks,ch13,char:72,488,ch50,d_main_50_af_04,,,솔린 5/5
 person:슈가,person,니케,슈가,136,35,1752,285,0,64,ch13,d_main_13_06_e,41,speaks,ch13,ch13,480,fl:coin_rush_show_down,fl:coin_rush_show_down_26,,,슈가 9/10
-person:페퍼,person,니케,페퍼,77,17,798,190,0,64,ch13,d_main_13af_01,1,named,ch13,ch13,486,ch49,d_main_49_03,,,페퍼 10/10
+person:페퍼,person,니케,페퍼,83,18,939,221,0,64,ch13,d_main_13af_01,1,named,ch13,ch13,497,fl:sky_on_the_rock,fl:sky_on_the_rock_14,,,페퍼 10/10
 person:버닝엄,person,인물,버닝엄,62,30,895,102,0,65,sub:세르반_03,sub:세르반_03,0,named,sub:세르반_03,sub:세르반_03,488,ch50,d_main_50_af_12,,,버닝엄 3/3
 org:아크_익스프레스,org,기업,아크 익스프레스,9,4,0,14,0,66,sub:철도로GO_00,sub:철도로GO_00,21,named,,sub:철도로GO_00,111,char:71,ep:d_nikke_soline_05,,,
 person:철도로GO,person,인물,철도로GO,1,1,68,2,0,66,sub:철도로GO_00,sub:철도로GO_00,0,named,sub:철도로GO_00,sub:철도로GO_00,66,sub:철도로GO_00,sub:철도로GO_00,,,철도로GO 2/2
@@ -287,7 +287,7 @@ person:퀀시,person,니케,퀀시,77,12,1102,197,0,171,char:401,ep:d_nikke_sin_
 org:메이드_포_유,org,스쿼드,메이드 포 유,20,11,0,24,0,175,event_maidinvalentine,event_maidinvalentine_01_e,23,named,,event_maidinvalentine,474,fl:persona_on_frontline,fl:persona_on_frontline_18,,,
 person:소다,person,니케,소다,125,28,1903,476,0,175,event_maidinvalentine,event_maidinvalentine_prologue,1,named,event_maidinvalentine,event_maidinvalentine,480,fl:coin_rush_show_down,fl:coin_rush_show_down_27,,,소다 10/10
 person:스윗_조니,person,인물,스윗 조니,17,2,257,5,0,175,event_maidinvalentine,event_maidinvalentine_03_e,15,speaks,event_maidinvalentine,event_maidinvalentine,355,event_romanticvalentine,event_romanticvalentine_epilogue,,,스윗 조니 3/3
-person:에이드,person,니케,에이드,151,33,1853,459,0,175,event_maidinvalentine,event_maidinvalentine_prologue,1,named,event_maidinvalentine,event_maidinvalentine,482,char:405,ep:d_nikke_sin_swiftbunny_02,,,에이드 3/3
+person:에이드,person,니케,에이드,152,34,1880,460,0,175,event_maidinvalentine,event_maidinvalentine_prologue,1,named,event_maidinvalentine,event_maidinvalentine,498,char:530,ep:d_nikke_sky_04,,,에이드 3/3
 person:코코아,person,니케,코코아,90,28,979,320,0,175,event_maidinvalentine,event_maidinvalentine_prologue,0,speaks,event_maidinvalentine,event_maidinvalentine,468,char:103,ep:d_nikke_laplace_ultimatehero_05,,,코코아 3/3
 place:Sweets_&_Cocoa,place,시설,Sweets & Cocoa,8,2,0,12,0,175,event_maidinvalentine,event_maidinvalentine_02_e,30,named,,event_maidinvalentine,355,event_romanticvalentine,event_romanticvalentine_03_s,,,
 org:세이메이카이,org,세력,세이메이카이,34,12,0,72,0,176,char:311,ep:d_nikke_cocoa_04,14,named,,char:311,486,ch49,d_main_49_03,,,
@@ -311,7 +311,7 @@ person:맥스,person,인물,맥스,21,5,90,99,0,181,event_bowwowparadise,event_b
 person:바비,person,인물,바비,1,1,1,0,0,181,event_bowwowparadise,event_bowwowparadise_epilogue,8,speaks,event_bowwowparadise,,181,event_bowwowparadise,event_bowwowparadise_epilogue,,,
 person:버디,person,인물,버디,2,2,5,0,0,181,event_bowwowparadise,event_bowwowparadise_epilogue,9,speaks,event_bowwowparadise,,238,char:451,ep:d_nikke_tia_03,버디,,버디 0/5
 person:부부,person,인물,부부,2,1,2,2,0,181,event_bowwowparadise,event_bowwowparadise_05_e,33,named,event_bowwowparadise,event_bowwowparadise,181,event_bowwowparadise,event_bowwowparadise_epilogue,,부부,부부 1/10 · 단위 2/2
-person:비스킷,person,니케,비스킷,64,15,1354,197,0,181,event_bowwowparadise,event_bowwowparadise_prologue,18,speaks,event_bowwowparadise,event_bowwowparadise,468,char:103,ep:d_nikke_laplace_ultimatehero_05,,,비스킷 3/3
+person:비스킷,person,니케,비스킷,66,16,1389,200,0,181,event_bowwowparadise,event_bowwowparadise_prologue,18,speaks,event_bowwowparadise,event_bowwowparadise,498,char:530,ep:d_nikke_sky_02,,,비스킷 3/3
 person:조이,person,인물,조이,2,1,1,1,0,181,event_bowwowparadise,event_bowwowparadise_05_e,39,named,event_bowwowparadise,event_bowwowparadise,181,event_bowwowparadise,event_bowwowparadise_epilogue,,조이,조이 1/4 · 단위 1/1
 person:코코,person,인물,코코,2,1,1,1,0,181,event_bowwowparadise,event_bowwowparadise_05_e,33,named,event_bowwowparadise,event_bowwowparadise,181,event_bowwowparadise,event_bowwowparadise_epilogue,,코코,코코 1/2 · 단위 1/1
 place:바우_와우_파라다이스,place,시설,바우 와우 파라다이스,3,1,0,5,0,181,event_bowwowparadise,event_bowwowparadise_06_s,9,named,,event_bowwowparadise,181,event_bowwowparadise,event_bowwowparadise_epilogue,,,
@@ -345,7 +345,7 @@ person:나루_2호,person,인물,나루 2호,12,7,16,1,0,203,char:392,ep:d_nikke
 person:나루_3호,person,인물,나루 3호,16,8,18,6,0,203,char:392,ep:d_nikke_rei_01,23,speaks,char:392,char:392,475,char:872,ep:d_nikke_ce009_03_04,,,나루 3호 5/5
 person:라이,person,니케,라이,102,15,1226,266,0,203,char:392,ep:d_nikke_rei_01,3,speaks,char:392,char:392,475,char:872,ep:d_nikke_ce009_03_05,,,라이 10/10
 person:츠바이,person,니케,츠바이,115,16,1285,256,0,203,char:392,ep:d_nikke_rei_01,24,speaks,char:392,char:392,475,char:872,ep:d_nikke_ce009_03_05,,,츠바이 3/3
-person:소라,person,니케,소라,35,10,729,120,0,209,event_bluewaterisland,event_bluewaterisland1_05_s,106,named,event_overthehorizon,event_bluewaterisland,488,ch50,d_main_50_11_s,,,소라 5/5
+person:소라,person,니케,소라,38,12,761,125,0,209,event_bluewaterisland,event_bluewaterisland1_05_s,106,named,event_overthehorizon,event_bluewaterisland,498,char:530,ep:d_nikke_sky_03,,,소라 5/5
 place:블루워터_아일랜드,place,섬,블루워터 아일랜드,4,3,0,7,0,209,event_bluewaterisland,event_bluewaterisland2_epilogue,2,named,,event_bluewaterisland,226,event_seayouagain1,event_seayouagain2_06_e,,,
 person:티미,person,인물,티미,34,9,77,175,0,212,event_nyanyaparadise,event_nyanyaparadise_03_s,20,speaks,event_nyanyaparadise,event_nyanyaparadise,476,char:870,ep:d_nikke_ce009_01_04,,,티미 5/5
 incident:1차_지상_탈환전,incident,작전,1차 지상 탈환전,5,4,0,6,6,214,ch23,d_main_23_08_e,4,named,,ch23,467,fl:project_matis,fl:project_matis_02,,,
@@ -494,7 +494,7 @@ person:린네,person,인물,린네,8,1,72,47,0,365,fl:for_rest,fl:for_rest_01,23
 org:쿠킹오일,org,스쿼드,쿠킹오일,16,5,0,24,0,367,event_newflavor,event_newflavor_01_s,22,named,,event_newflavor,449,char:620,ep:d_nikke_snowcrane_03,,,
 person:브래디,person,니케,브래디,36,4,1119,195,0,367,event_newflavor,event_newflavor_prologue,3,speaks,event_newflavor,event_newflavor,372,char:521,ep:d_nikke_crust_04,,,브래디 3/3
 person:메카_시프티,person,인물,메카 시프티,16,1,284,68,0,369,event_foolburstday,event_foolburstday_01,8,speaks,event_foolburstday,event_foolburstday,369,event_foolburstday,event_foolburstday_14,,,메카 시프티 3/3
-person:스카이,person,인물,스카이,18,7,107,20,0,373,ch37,d_main_37_08_s,162,named,event_overthehorizon,ch37,488,ch50,d_main_50_11_s,,,스카이 3/3
+person:스카이,person,니케,스카이,38,9,982,196,0,373,ch37,d_main_37_08_s,162,named,event_overthehorizon,ch37,498,char:530,ep:d_nikke_sky_05,,,스카이 3/3
 person:민트,person,니케,민트,83,13,1611,349,0,375,ch38,d_main_38_05_s,53,speaks,ch38,ch38,461,char:601,ep:d_nikke_prika_05,,,민트 10/10
 person:프리카,person,니케,프리카,70,12,1116,289,0,375,ch38,d_main_38_05_s,82,named,ch38,ch38,461,char:601,ep:d_nikke_prika_05,,,프리카 3/3
 person:모리,person,니케,모리,85,10,1795,385,0,377,event_unbreakablesphere1,event_unbreakablesphere1_prologue,76,speaks,event_unbreakablesphere1,event_unbreakablesphere1,484,side:gingerbread_house,side:gingerbread_house_18,,,모리 5/5
@@ -512,8 +512,8 @@ person:콤,person,인물,콤,22,2,535,103,0,387,event_ce006,event_ce006_1_03_s,6
 person:헤르민,person,인물,헤르민,17,1,362,49,0,387,event_ce006,event_ce006_2_01_e,39,speaks,event_ce006,event_ce006,387,event_ce006,event_ce006_3_epilogue,,,헤르민 3/3
 org:5차_강하_부대,org,부대,5차 강하 부대,1,1,0,1,0,389,char:850,ep:d_nikke_ce006_01_01,38,named,,char:850,389,char:850,ep:d_nikke_ce006_01_01,,,
 org:7차_강하_부대,org,부대,7차 강하 부대,1,1,0,1,0,389,char:850,ep:d_nikke_ce006_01_01,36,named,,char:850,389,char:850,ep:d_nikke_ce006_01_01,,,
-org:오버_더_호라이즌,org,스쿼드,오버 더 호라이즌,7,4,0,10,0,391,event_overthehorizon,event_overthehorizon_01_s,8,named,,event_overthehorizon,488,ch50,d_main_50_af_10,,,
-person:시엘로,person,인물,시엘로,19,6,142,15,0,391,event_overthehorizon,event_overthehorizon_01_s,37,speaks,event_overthehorizon,event_overthehorizon,488,ch50,d_main_50_11_s,,,시엘로 3/3
+org:오버_더_호라이즌,org,스쿼드,오버 더 호라이즌,13,6,0,18,0,391,event_overthehorizon,event_overthehorizon_01_s,8,named,,event_overthehorizon,498,char:530,ep:d_nikke_sky_03,,,
+person:시엘로,person,인물,시엘로,22,8,165,18,0,391,event_overthehorizon,event_overthehorizon_01_s,37,speaks,event_overthehorizon,event_overthehorizon,498,char:530,ep:d_nikke_sky_03,,,시엘로 3/3
 place:승리의_날개_호,place,탈것,승리의 날개 호,25,8,0,92,96,391,event_overthehorizon,event_overthehorizon_01_e,25,named,,event_overthehorizon,488,ch50,d_main_50_af_10,,,
 person:꼼꼼이,person,인물,꼼꼼이,2,1,13,4,0,393,fl:boom_the_ghost,fl:boom_the_ghost_15,5,named,fl:boom_the_ghost,fl:boom_the_ghost,393,fl:boom_the_ghost,fl:boom_the_ghost_18,,,꼼꼼이 3/3
 person:뚝딱이,person,인물,뚝딱이,3,2,31,20,0,393,fl:boom_the_ghost,fl:boom_the_ghost_15,2,named,fl:boom_the_ghost,fl:boom_the_ghost,456,char:441,ep:d_nikke_avistar_03,,,뚝딱이 3/3
@@ -632,6 +632,8 @@ person:6호,person,인물,6호,1,1,34,0,0,491,fl:maria-n,fl:maria-n_12,72,speaks
 person:닥터_마리아,person,인물,닥터 마리아,25,2,820,77,0,491,fl:maria-n,fl:maria-n_00,2,speaks,fl:maria-n,fl:maria-n,492,erelic:maria-n_dialog,erelic:maria-n_dialog_06,,,닥터 마리아 5/5
 person:마리아-n,person,인물,마리아-n,24,3,499,55,0,491,fl:maria-n,fl:maria-n_00,6,speaks,fl:maria-n,fl:maria-n,493,erelic:fading_affection,erelic:fading_affection_251,,,마리아-n 5/5
 person:에블라,person,인물,에블라 박사,6,1,0,12,0,491,fl:maria-n,fl:maria-n_05,51,named,,fl:maria-n,491,fl:maria-n,fl:maria-n_25,,,에블라 박사 5/5
+person:세피,person,인물,세피,14,1,319,195,0,497,fl:sky_on_the_rock,fl:sky_on_the_rock_01,24,named,fl:sky_on_the_rock,fl:sky_on_the_rock,497,fl:sky_on_the_rock,fl:sky_on_the_rock_14,,,세피 5/5
+place:락_스피릿호,place,탈것,락 스피릿호,3,1,0,7,0,497,fl:sky_on_the_rock,fl:sky_on_the_rock_12,50,named,,fl:sky_on_the_rock,497,fl:sky_on_the_rock,fl:sky_on_the_rock_14,,,
 org:에덴,org,단체,에덴,0,0,0,0,0,,,,,,,,,,,,,
 org:인큐베이터,org,스쿼드,인큐베이터,0,0,0,0,0,,,,,,,,,,,인큐베이터,,인큐베이터 5/10
 org:프로토콜,org,스쿼드,프로토콜,0,0,0,0,0,,,,,,,,,,,프로토콜,,프로토콜 7/10

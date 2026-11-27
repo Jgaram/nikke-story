@@ -1,0 +1,14 @@
+{
+  "unit": "fl:sky_on_the_rock",
+  "why": {
+    "text": "방주에 훈련 · 정찰이 아니면 사람을 태운 비행을 막는 명령이 기한 없이 내려져 있고, 그 서류 절차가 오버 더 호라이즌을 거친다는 것이 여기서 나온다.",
+    "src": "e0c5b215dc",
+    "session": "N3",
+    "by": "claude",
+    "date": "2026-11-27",
+    "status": "확정",
+    "reviews": [
+      { "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "N3", "hash": "42f1fd4aae", "note": "N3 2026-11-19 U3 — 새 단위 why(참고, F3224)" }
+    ]
+  }
+}

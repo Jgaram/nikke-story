@@ -472,3 +472,6 @@ setup_payoff,Q389-2,Q389,d_main_50_11_s,d_main_50_12,ch50,ch50,488,488,전부,F3
 setup_payoff,Q392-2,Q392,d_main_50_12,fl:maria-n_24,ch50,fl:maria-n,488,491,전부,F3178,확실,확정
 setup_payoff,Q396-2,Q396,fl:maria-n_00,fl:maria-n_22,fl:maria-n,fl:maria-n,491,491,전부,F3174,확실,확정
 setup_payoff,Q397-2,Q397,fl:maria-n_17,fl:maria-n_26,fl:maria-n,fl:maria-n,491,491,일부,F3183,확실,확정
+setup_payoff,Q403-2,Q403,fl:sky_on_the_rock_01,fl:sky_on_the_rock_07,fl:sky_on_the_rock,fl:sky_on_the_rock,497,497,일부,F3229,확실,확정
+setup_payoff,Q403-3,Q403,fl:sky_on_the_rock_01,fl:sky_on_the_rock_12,fl:sky_on_the_rock,fl:sky_on_the_rock,497,497,전부,F3233,확실,확정
+setup_payoff,Q404-2,Q404,fl:sky_on_the_rock_07,fl:sky_on_the_rock_14,fl:sky_on_the_rock,fl:sky_on_the_rock,497,497,전부,F3236,확실,확정

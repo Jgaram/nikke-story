@@ -1486,6 +1486,7 @@ event_bluewaterisland,event_seayouagain1,keyword,2,2,auto,0,,concept:크라켄 p
 event_bluewaterisland,event_claymore,setup_payoff,1,2,record,0,E212,,209,303,이벤트,이벤트
 event_bluewaterisland,event_beautyfullshot1,callback,1,2,record,0,E426,,209,305,이벤트,이벤트
 event_bluewaterisland,ch39,keyword,1,2,auto,0,,place:리페어_센터,209,396,이벤트,메인
+event_bluewaterisland,fl:sky_on_the_rock,character,1,2,auto,0,,person:페퍼,209,497,이벤트,이벤트
 char:132,char:14,character,1,1,auto,0,,person:네온,210,211,호감도,호감도
 char:132,event_goldencoinrush1,character,1,2,auto,0,,person:메어리,210,300,호감도,이벤트
 char:14,sub:해결사_카페_스위티_00,character,1,1,auto,0,,person:네온,211,220,호감도,서브퀘스트
@@ -2929,6 +2930,8 @@ event_overthehorizon,fl:ark_ranger,callback,2,3,record,0,E1182 F2017-2,,391,462,
 event_overthehorizon,ch47,callback,1,3,record,0,E1224,,391,470,이벤트,메인
 event_overthehorizon,ch47,character,1,2,auto,0,,person:시엘로,391,470,이벤트,메인
 event_overthehorizon,relic:승리를_부르는_그림자,setup_payoff,1,3,record,0,E778,,391,471,이벤트,유실물
+event_overthehorizon,fl:sky_on_the_rock,character,1,2,auto,0,,person:스카이,391,497,이벤트,이벤트
+event_overthehorizon,fl:sky_on_the_rock,keyword,1,2,auto,0,,org:오버_더_호라이즌,391,497,이벤트,이벤트
 char:532,fl:2x2_love_2ch,callback,1,3,record,0,E1510,,392,445,호감도,이벤트
 char:532,fl:2x2_love_2ch,character,1,2,auto,0,,person:소라,392,445,호감도,이벤트
 fl:boom_the_ghost,char:234,character,1,2,auto,0,,person:도로시,393,394,이벤트,호감도
@@ -3481,6 +3484,7 @@ fl:ark_ranger,fl:coin_rush_show_down,keyword,2,2,auto,0,,org:엘리시온 org:�
 fl:ark_ranger,ch49,callback,1,3,record,0,E1673,,462,486,이벤트,메인
 fl:ark_ranger,ch50,character,2,2,auto,0,,person:아니스 person:트로니,462,488,이벤트,메인
 fl:ark_ranger,ch50,keyword,1,2,auto,0,,org:카운터스,462,488,이벤트,메인
+fl:ark_ranger,char:530,character,1,2,auto,0,,person:소라,462,498,이벤트,호감도
 char:570,fl:wave_to_you,keyword,1,1,auto,0,,place:방주,463,464,호감도,이벤트
 char:570,ch49,keyword,1,2,auto,0,,org:아크레인저,463,486,호감도,메인
 fl:wave_to_you,char:515,character,1,2,auto,0,,person:신데렐라,464,465,이벤트,호감도
@@ -3503,6 +3507,7 @@ fl:project_matis,fl:great_villain_union,character,1,2,auto,0,,person:드레이�
 fl:project_matis,fl:coin_rush_show_down,character,1,2,auto,0,,person:슈엔,467,480,이벤트,이벤트
 fl:project_matis,fl:coin_rush_show_down,keyword,1,2,auto,0,,org:미실리스,467,480,이벤트,이벤트
 char:103,ch50,character,1,2,auto,0,,person:라플라스,468,488,호감도,메인
+char:103,char:530,character,1,2,auto,0,,person:비스킷,468,498,호감도,호감도
 char:105,ch47,keyword,1,1,auto,0,,concept:니케,469,470,호감도,메인
 char:105,ch49,keyword,1,2,auto,0,,org:메티스,469,486,호감도,메인
 char:105,ch50,character,1,2,auto,0,,person:맥스웰,469,488,호감도,메인
@@ -3579,6 +3584,7 @@ fl:coin_rush_show_down,char:405,character,1,2,auto,0,,person:신,480,482,이벤�
 fl:coin_rush_show_down,side:gingerbread_house,keyword,2,1,auto,0,,concept:니케 place:방주,480,484,이벤트,사이드
 fl:coin_rush_show_down,ch49,keyword,1,1,auto,0,,org:중앙_정부,480,486,이벤트,메인
 fl:coin_rush_show_down,ch50,character,1,2,auto,0,,person:슈엔,480,488,이벤트,메인
+fl:coin_rush_show_down,fl:sky_on_the_rock,character,1,2,auto,0,,person:잉그리드,480,497,이벤트,이벤트
 fl:little_witch_trick,char:63,character,1,2,auto,0,,person:벨로타,483,485,이벤트,호감도
 side:gingerbread_house,ch49,character,2,2,auto,0,,person:레비 person:레비아탄 person:퀸,484,486,사이드,메인
 side:gingerbread_house,ch49,keyword,5,2,auto,0,,concept:랩쳐 concept:침식 concept:헬레틱 place:방주 place:지상,484,486,사이드,메인
@@ -3617,9 +3623,11 @@ fl:maria-n,erelic:fading_affection,callback,12,3,record,0,E1735 E1736 E1737 E174
 fl:maria-n,erelic:fading_affection,keyword,4,2,auto,0,,concept:니케 concept:랩쳐 concept:블랙스미스 place:지상,491,493,이벤트,유실물
 fl:maria-n,char:19,callback,1,2,record,0,E1759,,491,495,이벤트,호감도
 fl:maria-n,char:472,keyword,1,2,auto,0,,place:궤도_엘리베이터,491,496,이벤트,호감도
+fl:maria-n,fl:sky_on_the_rock,keyword,1,1,auto,0,,place:방주,491,497,이벤트,이벤트
 erelic:maria-n_dialog,erelic:fading_affection,character,3,2,auto,0,,person:닥터_마리아 person:마리아-n person:마리안,492,493,유실물,유실물
 erelic:maria-n_dialog,erelic:fading_affection,keyword,1,2,auto,0,,concept:침식,492,493,유실물,유실물
 erelic:maria-n_dialog,char:473,keyword,1,2,auto,0,,concept:NIMPH,492,494,유실물,호감도
 erelic:fading_affection,char:19,character,1,2,auto,0,,person:마리안,493,495,유실물,호감도
 char:473,char:472,character,1,2,auto,0,,person:세실,494,496,호감도,호감도
 char:473,char:472,keyword,1,2,auto,0,,place:에덴,494,496,호감도,호감도
+fl:sky_on_the_rock,char:530,character,1,2,auto,0,,person:스카이,497,498,이벤트,호감도

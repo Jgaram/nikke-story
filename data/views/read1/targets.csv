@@ -1,6 +1,6 @@
 target,type,name,facts,questions,open_questions,events,units,first_unit,first_order,last_unit,last_order,introduced_in,links
-person:지휘관,person,지휘관,603,29,9,51,260,ch00,1,char:19,495,ch00,0
-place:방주,place,방주,264,18,2,39,137,ch01,2,fl:maria-n,491,,0
+person:지휘관,person,지휘관,606,29,9,51,262,ch00,1,char:530,498,ch00,0
+place:방주,place,방주,265,19,3,39,138,ch01,2,fl:sky_on_the_rock,497,,0
 person:라피,person,라피,205,16,4,27,74,ch00,1,erelic:fading_affection,493,ch00,1
 person:마리안,person,마리안,178,18,5,27,35,ch00,1,char:19,495,ch00,2
 person:도로시,person,도로시,166,11,4,13,39,char:221,94,ch50,488,,0
@@ -9,8 +9,8 @@ org:중앙_정부,org,중앙 정부,155,4,1,8,88,ch00,1,fl:coin_rush_show_down,4
 concept:니케,concept,니케,145,4,3,7,101,ch00,1,fl:project_matis,467,,0
 org:갓데스,org,갓데스,139,4,0,12,48,relic:갓데스스쿼드리포트,19,relic:신임_장교의_일지,489,relic:갓데스스쿼드리포트,0
 concept:랩쳐,concept,랩쳐,126,13,5,18,85,ch01,2,fl:maria-n,491,,0
+person:잉그리드,person,잉그리드,129,8,4,9,62,ch01,2,fl:sky_on_the_rock,497,ch01,1
 person:에닉,person,에닉,126,10,4,12,41,ch04,15,fl:maria-n,491,ch04,0
-person:잉그리드,person,잉그리드,127,8,4,9,61,ch01,2,ch50,488,ch01,1
 person:슈엔,person,슈엔,127,6,3,5,49,ch02,4,ch50,488,ch02,1
 person:신데렐라,person,신데렐라,126,7,1,22,33,event_redash,251,ch50,488,event_redash,2
 person:스노우_화이트,person,스노우 화이트,128,4,0,14,44,ch06,26,ch50,488,ch06,0
@@ -100,8 +100,8 @@ person:지즈,person,지즈,33,0,0,1,15,ch34,336,fl:great_villain_union,478,ch37
 place:갱생관,place,갱생관,32,1,1,0,18,char:20,90,fl:coin_rush_show_down,480,ch02,0
 person:K,person,K,32,0,0,0,8,ch14,69,fl:reborn_evil,407,sub:랩칠리언_06,0
 person:글러트니,person,글러트니,30,2,0,3,10,event_oldtales1,338,ch50,488,event_oldtales1,0
+person:메어리,person,메어리,32,0,0,1,17,char:130,100,fl:sky_on_the_rock,497,ch13,0
 person:목단,person,목단,31,1,0,6,14,event_cherryblossom,183,fl:ark_ranger,462,event_cherryblossom,0
-person:메어리,person,메어리,31,0,0,1,16,char:130,100,fl:terminus_ticket,425,ch13,0
 place:지상,place,지상,30,1,0,1,25,ch01,2,relic:거인을찾아서,437,,0
 concept:E2_크리스탈,concept,E2 크리스탈,29,1,0,2,11,ch31,308,fl:ark_ranger,462,ch31,0
 person:지엔,person,지엔,27,3,0,4,7,side:wordless,331,fl:project_matis,467,side:wordless,0
@@ -127,9 +127,9 @@ person:자칼,person,자칼,25,0,0,3,15,ch16,80,ch49,486,,0
 concept:에블라_입자,concept,에블라 입자,22,2,0,2,21,ch03,10,fl:maria-n,491,ch02,0
 person:메이든,person,메이든,23,1,0,1,9,ch12,59,fl:little_witch_trick,483,,0
 person:벨로타,person,벨로타,24,0,0,2,8,char:61,103,char:63,485,,0
+person:에이드,person,에이드,24,0,0,0,13,event_maidinvalentine,175,char:530,498,,0
 place:코인_러시,place,코인 러시,22,2,1,1,10,ch22,195,fl:coin_rush_show_down,480,,0
 org:언리미티드,org,언리미티드,23,0,0,0,11,ch05,20,ch50,488,ch05,0
-person:에이드,person,에이드,23,0,0,0,12,event_maidinvalentine,175,fl:coin_rush_show_down,480,,0
 item:하모니_큐브,item,하모니 큐브,22,0,0,2,10,relic:반드시사수하라,292,ch50,488,ch30,0
 org:인류연합군,org,인류연합군,21,1,1,0,10,char:810,231,relic:궤도엘리베이터음모론,453,char:810,0
 org:저지스,org,저지스,22,0,0,0,7,event_ltk,187,ch44,436,event_ltk,0
@@ -176,6 +176,7 @@ person:신,person,신,16,1,0,1,5,char:401,171,char:405,482,,0
 person:아비스타,person,아비스타,17,0,0,1,11,ch36,360,char:600,459,,0
 person:엔메,person,엔메,17,0,0,0,1,fl:project_matis,467,fl:project_matis,467,fl:project_matis,0
 person:팬텀,person,팬텀,15,2,0,2,9,event_phantomthiefvsdetective,328,char:870,476,event_phantomthiefvsdetective,0
+person:페퍼,person,페퍼,17,0,0,1,8,char:130,100,fl:sky_on_the_rock,497,,0
 place:블랙넷,place,블랙넷,16,1,0,6,12,sub:콜렉터_00,7,ch45,450,sub:콜렉터_00,0
 place:전초기지,place,전초기지,17,0,0,1,15,ch02,4,ch50,488,ch02,0
 concept:지상_탈환,concept,지상 탈환,16,0,0,1,13,sub:테트라_커넥트_00,6,ch47,470,,0
@@ -199,6 +200,7 @@ person:디젤,person,디젤,15,0,0,1,10,char:72,93,ch50,488,,0
 person:레오나,person,레오나,15,0,0,0,7,char:381,182,char:870,476,,0
 person:루피,person,루피,15,0,0,0,10,ch15,75,fl:2x2_love_2ch,445,,0
 person:모더니아,person,모더니아,13,2,0,2,8,ch06,26,fl:maria-n,491,ch06,1
+person:스카이,person,스카이,15,0,0,0,3,event_overthehorizon,391,char:530,498,,0
 person:크러스트,person,크러스트,15,0,0,0,8,event_goldencoinrush1,300,fl:little_witch_trick,483,,0
 person:킬로,person,킬로,15,0,0,0,4,event_lastkingdom1,295,event_goddessfall1,418,event_lastkingdom1,0
 person:프레자일,person,프레자일,15,0,0,1,5,ch29,291,ch45,450,ch29,0
@@ -224,7 +226,6 @@ person:솔린,person,솔린,13,0,0,0,6,char:72,93,fl:terminus_ticket,425,,0
 person:아크레인저_블랙,person,아크레인저 블랙,13,0,0,1,4,event_darkhero,298,char:570,463,,0
 person:애니힐리오,person,애니힐리오,11,2,1,1,4,fl:ark_ranger,462,ch50,488,fl:ark_ranger,0
 person:콤,person,콤,13,0,0,0,2,event_ce006,387,char:851,390,event_ce006,0
-person:페퍼,person,페퍼,13,0,0,1,7,char:130,100,char:502,395,,0
 person:프림,person,프림,13,0,0,0,11,char:11,86,fl:lie_cause_recoil,438,,0
 person:플로라,person,플로라,13,0,0,1,6,ch27,270,fl:coin_rush_show_down,480,ch27,0
 place:블루워터_아일랜드,place,블루워터 아일랜드,12,1,0,1,5,event_bluewaterisland,209,char:15,227,event_bluewaterisland,0
@@ -258,6 +259,7 @@ person:VII,person,VII,11,0,0,0,1,event_lordforjustice,385,event_lordforjustice,3
 person:X,person,X,11,0,0,0,3,char:40,188,fl:reborn_evil,407,char:40,0
 person:밀크,person,밀크,11,0,0,0,9,char:11,86,char:143,406,,0
 person:브리드,person,브리드,11,0,0,0,7,char:72,93,ch50,488,,0
+person:소라,person,소라,11,0,0,1,5,event_overthehorizon,391,char:530,498,event_overthehorizon,0
 person:애드미,person,애드미,11,0,0,0,8,ch14,69,ch50,488,,0
 person:요요,person,요요,11,0,0,0,1,event_staranis1,454,event_staranis1,454,event_staranis1,1
 person:프리시아,person,프리시아,11,0,0,1,4,event_redash,251,ch45,450,event_redash,1
@@ -275,6 +277,7 @@ org:일렉트릭_쇼크,org,일렉트릭 쇼크,10,0,0,0,7,ch27,270,ch47,470,,0
 person:누아르,person,누아르,10,0,0,0,9,event_BunnyX777,204,event_jinxplayer,325,ch22,0
 person:리스,person,리스,10,0,0,0,1,event_staranis1,454,event_staranis1,454,event_staranis1,1
 person:블랑,person,블랑,10,0,0,0,9,event_BunnyX777,204,event_jinxplayer,325,ch22,0
+person:세피,person,세피,8,2,0,3,1,fl:sky_on_the_rock,497,fl:sky_on_the_rock,497,fl:sky_on_the_rock,0
 person:센티,person,센티,10,0,0,0,8,char:82,98,fl:boom_the_ghost,393,,0
 person:스톨_3세,person,스톨 3세,10,0,0,0,1,ch43,434,ch43,434,ch43,1
 person:얀,person,얀,10,0,0,0,8,ch15,75,char:502,395,,0
@@ -289,11 +292,12 @@ org:마이티_툴즈,org,마이티 툴즈,9,0,0,0,9,char:82,98,ch47,470,,0
 org:바이스리터,org,바이스리터,8,1,1,0,8,ch17,140,ch50,488,ch17,0
 org:쉐이드,org,쉐이드,6,3,1,3,4,fl:coins_in_rush,404,event_staranis1,454,fl:coins_in_rush,0
 org:아크레인저,org,아크레인저,9,0,0,1,5,event_brandnewyear,157,ch50,488,,0
+org:오버_더_호라이즌,org,오버 더 호라이즌,9,0,0,0,5,event_overthehorizon,391,fl:sky_on_the_rock,497,event_overthehorizon,0
 person:노벨,person,노벨,9,0,0,0,9,ch09,43,fl:little_witch_trick,483,,0
 person:레비,person,레비,9,0,0,0,4,side:mudfish,370,side:gingerbread_house,484,side:mudfish,1
 person:루주,person,루주,9,0,0,0,5,event_BunnyX777,204,char:272,327,event_goldencoinrush1,0
 person:브래디,person,브래디,8,1,1,0,4,event_newflavor,367,char:521,372,,0
-person:소라,person,소라,9,0,0,1,4,event_overthehorizon,391,fl:ark_ranger,462,event_overthehorizon,0
+person:비스킷,person,비스킷,9,0,0,0,6,event_bowwowparadise,181,char:530,498,,0
 person:아이리,person,아이리,9,0,0,0,6,ch36,360,ch46,452,,0
 person:앨든,person,앨든,8,1,1,0,1,fl:persona_on_frontline,474,fl:persona_on_frontline,474,fl:persona_on_frontline,1
 person:총사령관,person,총사령관,8,1,0,1,3,fl:good_world,448,fl:maria-n,491,fl:good_world,0
@@ -324,7 +328,6 @@ concept:적합자,concept,적합자,7,0,0,0,6,event_redash,251,event_oldtales1,3
 item:아틀라스_케이지,item,아틀라스 케이지,7,0,0,0,5,ch13,64,event_goddessfall1,418,side:eden_spear,0
 person:레인,person,레인,7,0,0,0,1,fl:lie_cause_recoil,438,fl:lie_cause_recoil,438,fl:lie_cause_recoil,0
 person:볼트_MK.II,person,볼트 MK.II,7,0,0,0,4,sub:미실리스_연구팀_00,44,sub:미실리스_연구팀_03,167,sub:미실리스_연구팀_00,0
-person:비스킷,person,비스킷,7,0,0,0,5,event_bowwowparadise,181,event_secretgarden,345,,0
 person:아크레인저_레드,person,아크레인저 레드,7,0,0,1,2,event_darkhero,298,fl:ark_ranger,462,,0
 person:아트,person,아트,7,0,0,0,1,event_ce006,387,event_ce006,387,event_ce006,1
 person:엘세리아_나인,person,엘세리아 나인,7,0,0,0,4,fl:reborn_evil,407,char:841,410,fl:reborn_evil,0
@@ -342,7 +345,6 @@ org:라이프_토닉,org,라이프 토닉,5,1,1,0,3,char:241,121,event_lifeagain
 org:빌런_연합,org,빌런 연합,6,0,0,0,3,char:101,92,fl:great_villain_union,478,,0
 org:실버건,org,실버건,6,0,0,0,3,ch00,1,erelic:maria-n_dialog,492,ch00,0
 org:아크_익스프레스,org,아크 익스프레스,6,0,0,0,4,sub:철도로GO_00,66,char:71,111,sub:철도로GO_00,0
-org:오버_더_호라이즌,org,오버 더 호라이즌,6,0,0,0,4,event_overthehorizon,391,ch49,486,event_overthehorizon,0
 org:오버시어,org,오버시어,6,0,0,0,5,ch36,360,char:441,456,,0
 org:쿠킹오일,org,쿠킹오일,6,0,0,0,3,event_newflavor,367,ch43,434,,0
 org:패스파인더,org,패스파인더,6,0,0,1,4,ch27,270,ch44,436,,0
@@ -514,6 +516,7 @@ person:호프,person,호프,2,0,0,0,1,fl:ark_ranger,462,fl:ark_ranger,462,fl:ark
 person:히메노,person,히메노,2,0,0,0,1,char:802,180,char:802,180,char:802,0
 place:글리터_산맥,place,글리터 산맥,2,0,0,0,1,event_alonesurvivor,256,event_alonesurvivor,256,event_alonesurvivor,0
 place:라쿤_시티,place,라쿤 시티,2,0,0,0,2,fl:reborn_evil,407,char:842,409,,0
+place:락_스피릿호,place,락 스피릿호,2,0,0,0,1,fl:sky_on_the_rock,497,fl:sky_on_the_rock,497,fl:sky_on_the_rock,0
 place:모던_바,place,모던 바,2,0,0,0,1,char:290,354,char:290,354,char:290,0
 place:미들_시티,place,미들 시티,2,0,0,0,1,sub:고스트_00,22,sub:고스트_00,22,sub:고스트_00,0
 place:바우_와우_파라다이스,place,바우 와우 파라다이스,2,0,0,0,1,event_bowwowparadise,181,event_bowwowparadise,181,event_bowwowparadise,0
@@ -564,7 +567,6 @@ person:사쿠라_콜라보,person,사쿠라,1,0,0,0,1,char:836,362,char:836,362,
 person:세이라,person,세이라,1,0,0,0,1,event_footstepwalkrun1,350,event_footstepwalkrun1,350,event_footstepwalkrun1,0
 person:솔져_E.G.,person,솔져 E.G.,1,0,0,0,1,event_absolute1,400,event_absolute1,400,,0
 person:솔져_O.W.,person,솔져 O.W.,1,0,0,0,1,event_absolute1,400,event_absolute1,400,,0
-person:스카이,person,스카이,1,0,0,0,1,event_overthehorizon,391,event_overthehorizon,391,,0
 person:스퀴드,person,스퀴드,1,0,0,0,1,sub:랩칠리언_03,27,sub:랩칠리언_03,27,sub:랩칠리언_03,0
 person:알콜러버,person,알콜러버,1,0,0,0,1,sub:알콜러버_00,145,sub:알콜러버_00,145,,0
 person:저스틴,person,저스틴,1,0,0,0,1,sub:저스틴_00,58,sub:저스틴_00,58,sub:저스틴_00,0

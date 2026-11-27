@@ -243,4 +243,4 @@
 - [x] **U08** `fl:maria-n` 파트 6–8 · `erelic:maria-n_dialog` · `erelic:fading_affection` 파트 1–2 — 패치 2026-10-29 · 9.3만 자 · 6파트
 - [x] **U09** `erelic:fading_affection` 파트 3–7 — 패치 2026-10-29 · 9.8만 자 · 5파트
 - [x] **U10** `char:473` `char:19` `char:472` — 패치 2026-10-29 · 2.9만 자 · 3파트
-- [ ] **U11** `fl:sky_on_the_rock` `char:530` — 패치 2026-11-19 · 6만 자 · 4파트
+- [x] **U11** `fl:sky_on_the_rock` `char:530` — 패치 2026-11-19 · 6만 자 · 4파트

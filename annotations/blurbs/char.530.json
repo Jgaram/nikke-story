@@ -1,0 +1,21 @@
+{
+  "unit": "char:530",
+  "why": {
+    "text": "OVER THE HORIZON의 비행 교육에서 멀미로 의무실까지 가고도 고마워한 지휘관을 스카이가 그날 어떻게 보게 됐는지가 여기 있다.",
+    "src": "fd8a0355fc",
+    "session": "N3",
+    "by": "claude",
+    "date": "2026-11-27",
+    "status": "확정",
+    "reviews": [
+      {
+        "decision": "확정",
+        "by": "claude",
+        "date": "2026-11-27",
+        "session": "N3",
+        "hash": "fa6a0df6aa",
+        "note": "N3 2026-11-19 U3 — 새 단위 why(독립 — 첫 만남 회상이 앞 이벤트의 사정을 채워 고정 문장 대신)"
+      }
+    ]
+  }
+}

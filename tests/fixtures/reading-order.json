@@ -503,7 +503,9 @@
     "U09|x|erelic:fading_affection|3-7",
     "U10|x|char:473|",
     "U10|x|char:19|",
-    "U10|x|char:472|"
+    "U10|x|char:472|",
+    "U11| |fl:sky_on_the_rock|",
+    "U11| |char:530|"
   ],
   "read1Placed": [
     "R01|x|ch00|",
@@ -1009,7 +1011,9 @@
     "U09|x|erelic:fading_affection|3-7",
     "U10|x|char:473|",
     "U10|x|char:19|",
-    "U10|x|char:472|"
+    "U10|x|char:472|",
+    "U11| |fl:sky_on_the_rock|",
+    "U11| |char:530|"
   ],
   "sessions1": [
     "R01|x|ch00 ch01 ch02 sub:칠리페퍼_00 sub:테트라_커넥트_00 ch03 sub:세르반_00 ch04 ch05 sub:중앙_정부_공식__00 ch06",
@@ -1121,7 +1125,8 @@
     "U07|x|fl:maria-n",
     "U08|x|fl:maria-n erelic:maria-n_dialog erelic:fading_affection",
     "U09|x|erelic:fading_affection",
-    "U10|x|char:473 char:19 char:472"
+    "U10|x|char:473 char:19 char:472",
+    "U11| |fl:sky_on_the_rock char:530"
   ],
   "read2": [
     "P1|x|ch00|",
@@ -1626,7 +1631,9 @@
     "U09|x|erelic:fading_affection|3-7",
     "U10|x|char:473|",
     "U10|x|char:19|",
-    "U10|x|char:472|"
+    "U10|x|char:472|",
+    "U11| |fl:sky_on_the_rock|",
+    "U11| |char:530|"
   ],
   "sessions2": [
     "P1|x|ch00 ch01 relic:어느남자의수기 ch02 sub:칠리페퍼_00 sub:콜렉터_00 sub:콜렉터_01 sub:테트라_커넥트_00 relic:생존가이드1 relic:통화기록017515 ch03 sub:세르반_00 relic:방주추첨권",
@@ -1743,7 +1750,8 @@
     "U07|x|fl:maria-n",
     "U08|x|fl:maria-n erelic:maria-n_dialog erelic:fading_affection",
     "U09|x|erelic:fading_affection",
-    "U10|x|char:473 char:19 char:472"
+    "U10|x|char:473 char:19 char:472",
+    "U11| |fl:sky_on_the_rock char:530"
   ],
   "layers": [
     "ch00|1",

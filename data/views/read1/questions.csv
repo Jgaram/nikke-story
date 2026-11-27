@@ -399,3 +399,6 @@ Q398,fl:maria-n,491,fl:maria-n_12,열림,,,,,person:5호,확정,수송기에서 
 Q399,fl:maria-n,491,fl:maria-n_17,열림,,,,,person:에닉 concept:PROJECT_A.D.,확정,동면 상태로 언제든 꺼내 쓰도록 둔 엔더슨 클론 일곱 타입(1–6호 타입)은 그 뒤 재생산되었나 — 지금 어디서 무엇이 되었나?
 Q400,fl:maria-n,491,fl:maria-n_26,열림,,,,,person:에닉 person:지휘관,확정,퀸과 7호가 이어지는 상황이 오면 에닉은 봉인해 둔 퀸 · 반려 프로젝트를 어떻게 다시 시도하나?
 Q401,char:19,495,ep:d_nikke_marian_queen_01,열림,,,,,person:마리안 person:지휘관,확정,"홀로 깨어난 마리안이 떠올린, 지휘관과 둘이 지상을 가며 버킷 리스트를 이룬 여정은 언제의 일이고, 지휘관은 왜 마리안이 자기를 기억해 주기를 그토록 바랐나?"
+Q402,fl:sky_on_the_rock,497,fl:sky_on_the_rock_00,열림,,,,,place:방주,확정,"방주에는 왜 훈련 · 정찰 외 비행을 금지하는 명령이 내려졌고, 언제 풀리나?"
+Q403,fl:sky_on_the_rock,497,fl:sky_on_the_rock_01,풀림,Q403-2:일부 Q403-3:전부,fl:sky_on_the_rock,F3229 F3233,0,person:세피,확정,"세피는 왜 그토록 절박하게 열기구를 서두르고, 누구와 무슨 약속을 했나?"
+Q404,fl:sky_on_the_rock,497,fl:sky_on_the_rock_07,풀림,Q404-2:전부,fl:sky_on_the_rock,F3236,0,person:세피,확정,세피는 수술을 받아 살 수 있을까?

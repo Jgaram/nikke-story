@@ -2176,6 +2176,23 @@
       "by": "claude",
       "session": "N3",
       "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-10-18", "session": "N3", "note": "근거 줄 확인 — 실장 밖 인물, 이 단위에서 처음 드러남(배신 = 앞서 끝난 소속)" }]
+    },
+    {
+      "id": "T144",
+      "person": "person:스카이",
+      "org": "org:오버_더_호라이즌",
+      "act": "소속",
+      "role": "리더 · 기장",
+      "records": ["F2008"],
+      "evidence": [{ "scene": "event_overthehorizon_01_s", "lines": [83] }],
+      "reason": "스카이가 스스로 오버 더 호라이즌 스쿼드의 리더이자 기장이라 소개한다(#83) — 실장판 스카이(char:530, 2026-11-19 출시)의 게임 스쿼드(OverTheHorizon)가 출시보다 앞서 원문에서 드러난 곳(W12d 공개 자리 ②). 엘리시온은 이 단위에 이름이 없어 출시 자리 그대로",
+      "confidence": "확실",
+      "status": "확정",
+      "by": "claude",
+      "session": "N3",
+      "reviews": [
+        { "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "N3", "note": "근거 줄 확인 — 새 실장판 스카이의 스쿼드가 OVER THE HORIZON에서 먼저 드러남(공개 자리 ②)" }
+      ]
     }
   ]
 }
