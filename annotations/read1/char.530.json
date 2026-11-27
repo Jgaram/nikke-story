@@ -32,67 +32,184 @@
       "status": "확정",
       "id": "F3237",
       "text": "상담 뒤 스카이는 오버 더 호라이즌 사무실에서 자꾸 지휘관의 미소를 떠올리며 멍하니 웃었고, 비스킷의 TV 강아지 훈련 방송('강아지는 믿음직하고 자상한 사람을 좋아한다')을 보고 자기 마음이 그와 같은지 확인하러 동물 보호소를 찾아갔다",
-      "about": ["person:스카이", "person:소라", "person:비스킷"],
-      "evidence": [{ "scene": "ep:d_nikke_sky_01", "lines": ["30-101"] }, { "scene": "ep:d_nikke_sky_02", "lines": ["4-17"] }],
+      "about": [
+        "person:스카이",
+        "person:소라",
+        "person:비스킷"
+      ],
+      "evidence": [
+        {
+          "scene": "ep:d_nikke_sky_01",
+          "lines": [
+            "30-101"
+          ]
+        },
+        {
+          "scene": "ep:d_nikke_sky_02",
+          "lines": [
+            "4-17"
+          ]
+        }
+      ],
       "reason": "소라의 귀띔(01 #50-67), 숙소 · 방송(#71-101), 보호소 방문(02 #4-17)",
-      "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "U11", "note": "U11 1회독 — 원문 대조 검토" }]
+      "reviews": [
+        {
+          "decision": "확정",
+          "by": "claude",
+          "date": "2026-11-27",
+          "session": "U11",
+          "note": "U11 1회독 — 원문 대조 검토"
+        }
+      ]
     },
     {
       "confidence": "확실",
       "status": "확정",
       "id": "F3238",
       "text": "비스킷과 강아지를 산책시킨 스카이는 강아지가 믿고 따를 수 있는 사람을 주인으로 여긴다는 것을 배우고, 지휘관을 생각하는 자기 마음이 주인을 생각하는 강아지의 마음과 같다고 여겨 지휘관을 '주인님'이라 불렀다 — 메이드로 오해받을 것이라는 소라의 말에 그만두고 메이드의 마음을 배우러 메이드 카페 견학을 갔다",
-      "about": ["person:스카이", "person:비스킷", "person:소라"],
-      "evidence": [{ "scene": "ep:d_nikke_sky_02", "lines": ["24-78"] }, { "scene": "ep:d_nikke_sky_03", "lines": ["13-71"] }],
+      "about": [
+        "person:스카이",
+        "person:비스킷",
+        "person:소라"
+      ],
+      "evidence": [
+        {
+          "scene": "ep:d_nikke_sky_02",
+          "lines": [
+            "24-78"
+          ]
+        },
+        {
+          "scene": "ep:d_nikke_sky_03",
+          "lines": [
+            "13-71"
+          ]
+        }
+      ],
       "reason": "산책 · 결론(02 #54-74), 비스킷의 당혹(#75-78), 주인님 호칭과 견학(03 #15-71)",
-      "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "U11", "note": "U11 1회독 — 원문 대조 검토" }]
+      "reviews": [
+        {
+          "decision": "확정",
+          "by": "claude",
+          "date": "2026-11-27",
+          "session": "U11",
+          "note": "U11 1회독 — 원문 대조 검토"
+        }
+      ]
     },
     {
       "confidence": "확실",
       "status": "확정",
       "id": "F3239",
       "text": "에이드는 스카이를 일일 메이드로 일하게 했고, 주인님이 행복하면 충분하다는 메이드의 마음과 달리 그 기쁨이 자기를 향하고 가장 가까이서 함께하고 싶다는 스카이에게 상대에게 가장 특별한 존재가 되고 싶은 마음이라고 짚어, 스카이는 자기 마음을 알아챘다",
-      "about": ["person:스카이", "person:에이드"],
-      "evidence": [{ "scene": "ep:d_nikke_sky_04", "lines": ["8-36", "70-90"] }],
+      "about": [
+        "person:스카이",
+        "person:에이드"
+      ],
+      "evidence": [
+        {
+          "scene": "ep:d_nikke_sky_04",
+          "lines": [
+            "8-36",
+            "70-90"
+          ]
+        }
+      ],
       "reason": "견학 · 일일 메이드(04 #8-36), 메이드의 마음과 비교(#70-90)",
-      "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "U11", "note": "U11 1회독 — 원문 대조 검토" }]
+      "reviews": [
+        {
+          "decision": "확정",
+          "by": "claude",
+          "date": "2026-11-27",
+          "session": "U11",
+          "note": "U11 1회독 — 원문 대조 검토"
+        }
+      ]
     },
     {
       "confidence": "확실",
       "status": "확정",
       "id": "F3240",
       "text": "스카이와 지휘관의 첫 만남은 지휘관이 비행 교육을 받으러 간 날이었다 — 스카이의 험한 비행에 지휘관이 멀미로 의무실까지 갔지만 탓하지 않고 재미있었다며 고마워해, 스카이는 그때 지휘관이 자상한 사람이라 느꼈다",
-      "about": ["person:스카이", "person:지휘관"],
-      "evidence": [{ "scene": "ep:d_nikke_sky_05", "lines": ["51-64"] }],
+      "about": [
+        "person:스카이",
+        "person:지휘관"
+      ],
+      "evidence": [
+        {
+          "scene": "ep:d_nikke_sky_05",
+          "lines": [
+            "51-64"
+          ]
+        }
+      ],
       "reason": "스카이 · 지휘관(05 #51-64)",
-      "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "U11", "note": "U11 1회독 — 원문 대조 검토" }]
+      "reviews": [
+        {
+          "decision": "확정",
+          "by": "claude",
+          "date": "2026-11-27",
+          "session": "U11",
+          "note": "U11 1회독 — 원문 대조 검토"
+        }
+      ]
     },
     {
       "confidence": "확실",
       "status": "확정",
       "id": "F3241",
       "text": "스카이는 지휘관을 다시 '캡틴'이라 부르기로 하고 아직 용기가 없어 마음을 말하지 못한다며 옷소매만 붙잡았고, 언젠가 먼저 대답을 들으러 가겠다고 속으로 다짐하며 소리 없이 '좋아해요, 캡틴'이라 했다",
-      "about": ["person:스카이", "person:지휘관"],
-      "evidence": [{ "scene": "ep:d_nikke_sky_05", "lines": ["7-12", "29-36", "76-92"] }],
+      "about": [
+        "person:스카이",
+        "person:지휘관"
+      ],
+      "evidence": [
+        {
+          "scene": "ep:d_nikke_sky_05",
+          "lines": [
+            "7-12",
+            "29-36",
+            "76-92"
+          ]
+        }
+      ],
       "reason": "호칭(05 #7-12), 말 못 하는 고민(#29-36), 독백 · 입 모양(#83-92)",
-      "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "U11", "note": "U11 1회독 — 원문 대조 검토" }]
+      "reviews": [
+        {
+          "decision": "확정",
+          "by": "claude",
+          "date": "2026-11-27",
+          "session": "U11",
+          "note": "U11 1회독 — 원문 대조 검토"
+        }
+      ]
     }
   ],
   "questions": [],
   "events": [],
   "times": [
     {
-      "confidence": "추정",
+      "confidence": "확실",
       "status": "확정",
       "id": "S418",
       "kind": "회상",
-      "text": "스카이와의 첫 만남 — 지휘관이 비행 교육을 받으러 간 날(OVER THE HORIZON의 비행 교육 무렵)",
+      "text": "스카이와의 첫 만남 — OVER THE HORIZON의 비행 교육(멀미로 의무실에 간 날)",
       "ref": "event_overthehorizon",
       "subject": "구간",
-      "at": [["무렵", "S240"]],
+      "at": [["중", "S240"]],
       "evidence": [{ "scene": "ep:d_nikke_sky_05", "lines": ["51-57"] }],
-      "reason": "'비행 교육을 받으러 갔을 때'(05 #52). OVER THE HORIZON에서 스카이 스쿼드의 비행 교육을 받는다(F2008) — 그 교육인지 더 앞인지는 원문에 없음",
-      "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "U11", "note": "U11 1회독 — 원문 대조 검토" }]
+      "reason": "'비행 교육을 받으러 갔을 때 · 멀미로 의무실 · 재미있게 훈련했다며 고마워함'(05 #52-57) — OVER THE HORIZON 의무실 장면(event_overthehorizon_03_s #7-11)과 같은 일",
+      "reviews": [
+        { "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "U11", "note": "U11 1회독 — 원문 대조 검토" },
+        {
+          "decision": "확정",
+          "by": "claude",
+          "date": "2026-11-27",
+          "session": "U11",
+          "note": "U11 2회독 바로잡기 — 의무실 장면(event_overthehorizon_03_s #7-11)과 같은 일이라 확실",
+          "before": "스카이와의 첫 만남 — 지휘관이 비행 교육을 받으러 간 날(OVER THE HORIZON의 비행 교육 무렵) · 확신도 추정"
+        }
+      ]
     }
   ],
   "targets": [],

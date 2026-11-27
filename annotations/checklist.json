@@ -956,6 +956,70 @@
       "note": "다시 뽑기(draft · handoff · export · order-snapshot · major-events — MARIA-n 픽업 이벤트) · check-quotes 0 · node --test 358 통과 · spoiler-check 세 독자 기본 0 · t=159–161 2건(5호 — 검색 이름이 없어 처음 나온 자리가 비었다, export가 인물도 이름이 든 확정 기록으로 대신하게 고친 뒤 t=161 0)",
       "session": "N3",
       "date": "2026-11-17"
+    },
+    {
+      "patch": "2026-11-19",
+      "unit": "fl:sky_on_the_rock",
+      "item": "identity",
+      "note": "같은 사람 · 다른 사람 드러남 없음 — 새 이름표 세피는 처음 나온 인물, ??? 6줄은 세피 · 스카이(I749 · I750)",
+      "session": "U11",
+      "date": "2026-11-27"
+    },
+    {
+      "patch": "2026-11-19",
+      "unit": "fl:sky_on_the_rock",
+      "item": "foreshadow",
+      "note": "세피 · 열기구 · 조혈 부전증 · 비행 금지를 원문 검색 — 이 이벤트 밖에 나온 곳 없음. 단위 안 앞 씬 암시는 E1765–E1771로",
+      "session": "U11",
+      "date": "2026-11-27"
+    },
+    {
+      "patch": "2026-11-19",
+      "unit": "fl:sky_on_the_rock",
+      "item": "chronology",
+      "note": "S417(OVER THE HORIZON 비행 교육 뒤)은 상대 자리뿐 — 시대 기준점을 좁히지 않는다. 비행 금지 명령은 메인과 잇는 단서 없음",
+      "session": "U11",
+      "date": "2026-11-27"
+    },
+    {
+      "patch": "2026-11-19",
+      "unit": "fl:sky_on_the_rock",
+      "item": "links",
+      "note": "오버 더 호라이즌 스쿼드가 나오지만 OVER THE HORIZON · ARK RANGER의 줄거리(승리의 날개 호)를 잇지 않는 따로 선 이야기 — 연작 다음 편 아님",
+      "session": "U11",
+      "date": "2026-11-27"
+    },
+    {
+      "patch": "2026-11-19",
+      "unit": "char:530",
+      "item": "identity",
+      "note": "같은 사람 · 다른 사람 드러남 없음 — 새 이름표 없음(강아지 · 손님은 비인물 · 단역)",
+      "session": "U11",
+      "date": "2026-11-27"
+    },
+    {
+      "patch": "2026-11-19",
+      "unit": "char:530",
+      "item": "foreshadow",
+      "note": "첫 만남(비행 교육 · 의무실)은 event_overthehorizon_03_s #7-11과 같은 일 — S418을 확실로 바로잡음. 그 밖에 새로 드러난 것 없음",
+      "session": "U11",
+      "date": "2026-11-27"
+    },
+    {
+      "patch": "2026-11-19",
+      "unit": "char:530",
+      "item": "chronology",
+      "note": "S418은 S240(OVER THE HORIZON) 중의 회상 — 시대 기준점을 좁히지 않는다",
+      "session": "U11",
+      "date": "2026-11-27"
+    },
+    {
+      "patch": "2026-11-19",
+      "unit": "char:530",
+      "item": "links",
+      "note": "호감도 일상극 — 기록에서 안 나오는 스토리 사이 관계 없음",
+      "session": "U11",
+      "date": "2026-11-27"
     }
   ]
 }

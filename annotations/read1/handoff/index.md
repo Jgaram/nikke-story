@@ -162,4 +162,4 @@
 | handoff/U08.md | 단위 요약 — fl:maria-n 파트 6-8 … erelic:fading_affection 파트 1-2 (3단위) | 8,649 |
 | handoff/U09.md | 단위 요약 — erelic:fading_affection 파트 3-7 | 2,775 |
 | handoff/U10.md | 단위 요약 — char:473 … char:472 (3단위) | 6,477 |
-| handoff/U11.md | 단위 요약 — fl:sky_on_the_rock · char:530 | 7,210 |
+| handoff/U11.md | 단위 요약 — fl:sky_on_the_rock · char:530 | 7,200 |

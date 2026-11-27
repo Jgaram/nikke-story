@@ -1,0 +1,29 @@
+{
+  "unit": "char:530",
+  "session": "U11",
+  "by": "claude",
+  "date": "2026-11-27",
+  "mentions": [],
+  "echoes": [],
+  "changes": [
+    {
+      "confidence": "확실",
+      "status": "확정",
+      "id": "D2362",
+      "person": "person:스카이",
+      "aspect": "관계",
+      "act": "변화",
+      "with": ["person:지휘관"],
+      "before": "'캡틴'이라 부르며 믿고 따르는 기장이었다",
+      "after": "지휘관을 좋아한다는 마음을 알아채고, 언젠가 먼저 대답을 들으러 가겠다고 다짐한다",
+      "trigger": [{ "scene": "ep:d_nikke_sky_04", "lines": ["82-90"] }],
+      "time": "S418",
+      "evidence": [{ "scene": "ep:d_nikke_sky_05", "lines": ["78-92"] }],
+      "reason": "에이드가 '가장 특별한 존재가 되고 싶은 마음'이라 짚음(04 #84) → 옷소매 · 독백 · '좋아해요, 캡틴'(05 #83-92)",
+      "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "U11", "note": "U11 2회독 — 원문 대조 검토" }]
+    }
+  ],
+  "life": [],
+  "revisit": [],
+  "note": "3층 — 인물 변화 · 줄기에 걸린 암시만. 미상 이름표 없음"
+}

@@ -407,6 +407,7 @@
   {"target":"person:닥터_마리아","name":"닥터 마리아","sample":5,"correct":5,"auto":"all","by":"claude","date":"2026-11-16"},
   {"target":"person:마리아-n","name":"마리아-n","sample":5,"correct":5,"auto":"all","note":"번호 이름표(마리아-2 …)도 같은 대상 — 서술 속 '마리아-n'은 모두 그 니케","by":"claude","date":"2026-11-16"},
   {"target":"person:에블라","name":"에블라 박사","sample":5,"correct":5,"auto":"all","by":"claude","date":"2026-11-16"},
-  {"target":"person:에바","name":"에바","sample":5,"correct":5,"auto":"all","note":"걸린 줄 8줄 — 모두 A.I. 에바(CH.15 일기 포함)","by":"claude","date":"2026-11-16"}
+  {"target":"person:에바","name":"에바","sample":5,"correct":5,"auto":"all","note":"걸린 줄 8줄 — 모두 A.I. 에바(CH.15 일기 포함)","by":"claude","date":"2026-11-16"},
+  {"target":"person:세피","name":"세피","sample":5,"correct":5,"auto":"all","note":"걸린 줄 195 — 모두 SKY ON THE ROCK의 세피(다른 단위에 나오지 않음)","by":"claude","date":"2026-11-27"}
  ]
 }

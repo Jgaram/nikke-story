@@ -1,0 +1,188 @@
+{
+  "unit": "fl:sky_on_the_rock",
+  "session": "U11",
+  "by": "claude",
+  "date": "2026-11-27",
+  "mentions": [
+    {
+      "confidence": "확실",
+      "status": "확정",
+      "id": "I749",
+      "target": "person:세피",
+      "speaker": true,
+      "evidence": [{ "scene": "fl:sky_on_the_rock_01", "lines": [13, "19-20"] }],
+      "reason": "문 너머 '도장 받으러 왔어' — 들어온 소녀가 #28부터 세피 이름표",
+      "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "U11", "note": "U11 2회독 — 원문 대조 검토" }]
+    },
+    {
+      "confidence": "확실",
+      "status": "확정",
+      "id": "I750",
+      "target": "person:스카이",
+      "speaker": true,
+      "evidence": [{ "scene": "fl:sky_on_the_rock_06", "lines": ["28-30"] }],
+      "reason": "'캡틴!'으로 깨운 이 — 바로 #32 스카이 '캡틴, 큰일이에요!'",
+      "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "U11", "note": "U11 2회독 — 원문 대조 검토" }]
+    }
+  ],
+  "echoes": [
+    {
+      "confidence": "확실",
+      "status": "확정",
+      "id": "E1765",
+      "act": "암시",
+      "points": ["F3228"],
+      "text": "누가 알려 줬냐는 물음에 세피가 '의ㅅ…'에서 말을 끊고, 혼자 사느냐는 물음에 '지금은 ㅂ…'에서 끊는다 — 의사 페퍼에게 듣고 병원에서 나온 입원 환자",
+      "about": ["person:세피"],
+      "evidence": [{ "scene": "fl:sky_on_the_rock_01", "lines": ["50-54", "65-67"] }],
+      "reason": "'의ㅅ…'(#51) · '지금은 ㅂ…'(#66). 07에서 페퍼 담당 입원 환자로 드러남",
+      "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "U11", "note": "U11 2회독 — 원문 대조 검토" }]
+    },
+    {
+      "confidence": "추정",
+      "status": "확정",
+      "id": "E1766",
+      "act": "암시",
+      "points": ["F3229"],
+      "text": "세피는 단 걸 좋아하지만 많이 먹으면 아플 거라 못 먹는다고 한다",
+      "about": ["person:세피"],
+      "evidence": [{ "scene": "fl:sky_on_the_rock_02", "lines": ["86-91"] }],
+      "reason": "'단 걸 많이 먹으면 아플 거래'(#90) — 스카이는 이 때문으로 넘김. 07의 병",
+      "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "U11", "note": "U11 2회독 — 원문 대조 검토" }]
+    },
+    {
+      "confidence": "추정",
+      "status": "확정",
+      "id": "E1767",
+      "act": "암시",
+      "points": ["F3229"],
+      "text": "업어 준 세피가 아이라 쳐도 너무 가벼워 걱정될 정도라고 지휘관이 짚는다",
+      "about": ["person:세피"],
+      "evidence": [{ "scene": "fl:sky_on_the_rock_03", "lines": ["64-66"] }],
+      "reason": "'좀 많이 가벼운 느낌'(#66) — 07의 조혈 부전증",
+      "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "U11", "note": "U11 2회독 — 원문 대조 검토" }]
+    },
+    {
+      "confidence": "추정",
+      "status": "확정",
+      "id": "E1768",
+      "act": "암시",
+      "points": ["F3230"],
+      "text": "하고 싶으니까 그냥 한다, 마음먹었으면 생각 말고 달려들라는 아빠의 말을 세피가 전하고 스카이는 책상 위 사진을 바라본다",
+      "about": ["person:세피", "person:스카이"],
+      "evidence": [{ "scene": "fl:sky_on_the_rock_02", "lines": ["101-112"] }],
+      "reason": "#103-111 — 09에서 스카이가 이 마음을 '락 스피릿'이라 부름(모티프)",
+      "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "U11", "note": "U11 2회독 — 원문 대조 검토" }]
+    },
+    {
+      "confidence": "추정",
+      "status": "확정",
+      "id": "E1769",
+      "act": "암시",
+      "points": ["F3234"],
+      "text": "스카이가 혼자 '내가 하고 싶으면 해! … I DO WHAT I WANT!'를 따라 부른다 — 하늘에서 세피와 함께 외치는 가사",
+      "about": ["person:스카이"],
+      "evidence": [{ "scene": "fl:sky_on_the_rock_01", "lines": ["2-9"] }],
+      "reason": "#2-9의 가사를 12 #117-120에서 둘이 외침(모티프)",
+      "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "U11", "note": "U11 2회독 — 원문 대조 검토" }]
+    },
+    {
+      "confidence": "추정",
+      "status": "확정",
+      "id": "E1770",
+      "act": "암시",
+      "points": ["F3234"],
+      "text": "언젠가 기회가 되면 지휘관과 꼭 열기구를 타고 싶다고 스카이가 말한다",
+      "about": ["person:스카이"],
+      "evidence": [{ "scene": "fl:sky_on_the_rock_00", "lines": ["78-81"] }],
+      "reason": "#78-81 — 12에서 지휘관과 락 스피릿호로 남",
+      "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "U11", "note": "U11 2회독 — 원문 대조 검토" }]
+    },
+    {
+      "confidence": "추정",
+      "status": "확정",
+      "id": "E1771",
+      "act": "암시",
+      "points": ["F3233"],
+      "text": "세피는 아빠와 함께 열심히 만든 열기구라 자랑하고, 스카이는 만든 사람의 애정이 가득 느껴진다고 한다",
+      "about": ["person:세피"],
+      "evidence": [{ "scene": "fl:sky_on_the_rock_04", "lines": ["17-20", "92-98"] }],
+      "reason": "#20 · #96-98 — 12에서 아빠와의 약속으로 드러남",
+      "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "U11", "note": "U11 2회독 — 원문 대조 검토" }]
+    },
+    {
+      "confidence": "확실",
+      "status": "확정",
+      "id": "E1773",
+      "act": "재언급",
+      "points": ["F3230"],
+      "text": "수술을 망설이는 세피에게 스카이가 '이제 와서 겁쟁이가 될 거예요?'라고 되돌려 준다",
+      "about": ["person:스카이", "person:세피"],
+      "evidence": [{ "scene": "fl:sky_on_the_rock_12", "lines": ["107-110"] }],
+      "reason": "06의 '겁쟁이'(F3230)를 그대로 돌려줌(#108)",
+      "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "U11", "note": "U11 2회독 — 원문 대조 검토" }]
+    }
+  ],
+  "changes": [
+    {
+      "confidence": "확실",
+      "status": "확정",
+      "id": "D2358",
+      "person": "person:스카이",
+      "aspect": "신념",
+      "act": "변화",
+      "before": "절차가 중요하다며 하고 싶은 일도 기다리라고만 했다",
+      "after": "절차를 어겨서라도 지금 해야 할 일을 하고 모든 책임을 지겠다고 한다",
+      "trigger": [{ "scene": "fl:sky_on_the_rock_06", "lines": ["90-106"] }],
+      "time": "S417",
+      "evidence": [{ "scene": "fl:sky_on_the_rock_10", "lines": ["31-36", "66-76"] }],
+      "reason": "'겁쟁이'(06)에 말문이 막힌 뒤, 잉그리드 앞에서 '몰래라도 띄우겠다 · 후회가 더 크다'(10 #67-76)",
+      "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "U11", "note": "U11 2회독 — 원문 대조 검토" }]
+    },
+    {
+      "confidence": "확실",
+      "status": "확정",
+      "id": "D2359",
+      "person": "person:스카이",
+      "aspect": "관계",
+      "act": "기준",
+      "with": ["person:세피"],
+      "text": "막무가내로 찾아온 소녀를 절차를 들어 돌려보내면서도 마음이 약해져 모질게 쫓아내지 못하는 기장이다",
+      "evidence": [{ "scene": "fl:sky_on_the_rock_01", "lines": ["71-77", "106-129"] }],
+      "reason": "절차 · 금지 명령으로 거절(#74-77 · #106-118), 남은 글씨가 눈에 밟힘(#125-129)",
+      "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "U11", "note": "U11 2회독 — 원문 대조 검토" }]
+    },
+    {
+      "confidence": "확실",
+      "status": "확정",
+      "id": "D2360",
+      "person": "person:스카이",
+      "aspect": "관계",
+      "act": "변화",
+      "with": ["person:세피"],
+      "before": "도와주려고만 하며 기다리라고 하던 조력자였다",
+      "after": "함께 열기구를 탈 동료로 같이 날고, 매일 병문안을 가겠다고 한다",
+      "trigger": [{ "scene": "fl:sky_on_the_rock_08", "lines": ["70-75"] }],
+      "time": "S417",
+      "evidence": [{ "scene": "fl:sky_on_the_rock_13", "lines": ["37-40", "118-124"] }],
+      "reason": "'같이 탈 생각이 아니라 도와주려고만'(08 #70-75) → 다음에도 같이 타요 · 매일 병문안(13 #38 · #120-124)",
+      "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "U11", "note": "U11 2회독 — 원문 대조 검토" }]
+    },
+    {
+      "confidence": "확실",
+      "status": "확정",
+      "id": "D2361",
+      "person": "person:잉그리드",
+      "aspect": "관계",
+      "act": "기준",
+      "with": ["person:스카이"],
+      "text": "스카이가 스스로 고르도록 일부러 길을 내주지 않고 각오를 지켜본 뒤, 그 비행을 훈련으로 처리해 덮어 주는 사장이다",
+      "evidence": [{ "scene": "fl:sky_on_the_rock_13", "lines": ["61-79", "83-85"] }],
+      "reason": "훈련 신청서(#67-72) · '처음부터 길을 만들어 주면 … 각오를 볼 수 없지'(#78-79)",
+      "reviews": [{ "decision": "확정", "by": "claude", "date": "2026-11-27", "session": "U11", "note": "U11 2회독 — 원문 대조 검토" }]
+    }
+  ],
+  "life": [],
+  "revisit": [],
+  "note": "2층 — 생활상은 하지 않는다. 정체 볼 줄 6줄 모두 정함(I749 · I750)"
+}
