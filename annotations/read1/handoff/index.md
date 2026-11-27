@@ -41,9 +41,9 @@
 | handoff/facts-34.md | 사실 목록 R98–U03 | 19,147 |
 | handoff/facts-35.md | 사실 목록 U04–U05 | 12,798 |
 | handoff/facts-36.md | 사실 목록 U06–U07 | 17,731 |
-| handoff/facts-37.md | 사실 목록 U08–P1 | 14,289 |
-| handoff/questions-solved-1.md | 풀린 의문 124건 | 19,972 |
-| handoff/questions-solved-2.md | 풀린 의문 124건 | 293 |
+| handoff/facts-37.md | 사실 목록 U08–P1 | 17,692 |
+| handoff/questions-solved-1.md | 풀린 의문 126건 | 19,972 |
+| handoff/questions-solved-2.md | 풀린 의문 126건 | 560 |
 | handoff/R01-1.md | 단위 요약 — ch00 … sub:세르반_00 (7단위) | 16,239 |
 | handoff/R01-2.md | 단위 요약 — ch04 … ch06 (4단위) | 13,670 |
 | handoff/R02-1.md | 단위 요약 — relic:어느남자의수기 … sub:세르반_02 (21단위) | 19,109 |
@@ -162,3 +162,4 @@
 | handoff/U08.md | 단위 요약 — fl:maria-n 파트 6-8 … erelic:fading_affection 파트 1-2 (3단위) | 8,649 |
 | handoff/U09.md | 단위 요약 — erelic:fading_affection 파트 3-7 | 2,775 |
 | handoff/U10.md | 단위 요약 — char:473 … char:472 (3단위) | 6,477 |
+| handoff/U11.md | 단위 요약 — fl:sky_on_the_rock · char:530 | 7,210 |

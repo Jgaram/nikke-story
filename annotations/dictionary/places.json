@@ -118,6 +118,12 @@
       "names": [{ "name": "승리의 날개", "how": "약칭" }]
     },
     {
+      "id": "place:락_스피릿호",
+      "name": "락 스피릿호",
+      "kind": "탈것",
+      "evidence": [{ "scene": "fl:sky_on_the_rock_12", "lines": [50] }]
+    },
+    {
       "id": "place:갱생관",
       "name": "갱생관",
       "kind": "시설",
