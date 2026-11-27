@@ -1108,6 +1108,14 @@
       "note": "호감도 판 그림 c530은 이미 있음(portraits.mjs 받음 0) — 새 이름표 없음, 모습 코드 해당 없음",
       "session": "N3",
       "date": "2026-11-27"
+    },
+    {
+      "patch": "2026-11-19",
+      "unit": null,
+      "item": "regen",
+      "note": "records check 오류 0 · major-events · draft · mentions · signals · addresses · handoff · order-snapshot · export · check-quotes 0(최장 38자) · node --test 358 통과 · spoiler-check 세 독자 기본 0건 + 자리 t=162–163(CH.50 뒤 · SKY ON THE ROCK · 스카이) 0건",
+      "session": "N3",
+      "date": "2026-11-27"
     }
   ]
 }
